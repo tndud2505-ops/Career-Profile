@@ -30,18 +30,18 @@ Windows에서는 `run_local_preview.bat`를 더블클릭해도 됩니다. macOS/
 
 ### 서비스 중
 
-- [K Stock](https://tndud2505-ops.github.io/Career_Profile/projects/k-stock.html) — **서비스 중 · 웹 서비스**. 국내 주식의 캔들·거래량·이동평균선과 비교 지표를 함께 보는 상세 차트 중심의 시장 탐색 서비스. [공개 링크 ↗](https://kstockclock.com/)
 - [트레인갤러리 (Train Gallery)](https://tndud2505-ops.github.io/Career_Profile/projects/train-gallery.html) — **서비스 중 · Android · Google Play 출시**. 운동 영상을 날짜별 달력에 기록하고 태그·즐겨찾기로 모아, 구간·자막·스티커를 편집해 선택한 영상으로 브이로그를 만드는 모바일 앱. [공개 링크 ↗](https://play.google.com/store/apps/details?id=com.trainingapp.traingallery)
-- [Jira Obsidian](https://tndud2505-ops.github.io/Career_Profile/projects/jira-mini.html) — **서비스 중 · Jira 앱**. Jira Cloud 이슈의 계층과 연결 관계를 시각화하고, 선행·연관·검증 관계를 직접 추가하는 앱. [Marketplace ↗](https://marketplace.atlassian.com/apps/1923219004) · [사용 안내 ↗](https://tndud2505-ops.github.io/jira-obsidian-support/docs.html)
 - [USED PICK](https://tndud2505-ops.github.io/Career_Profile/projects/used-market-agent.html) — **서비스 중 · 웹 · Android 출시**. 여러 중고 플랫폼의 PC 부품 매물을 통합 검색하고 모델별 시세·가격 추이·부품 조합 비용을 비교하는 웹·Android 서비스. [공개 링크 ↗](https://www.used-pick.com/) · [Google Play ↗](https://play.google.com/store/apps/details?id=com.usedpick.app)
 - [우리여정](https://tndud2505-ops.github.io/Career_Profile/projects/dulharu.html) — **서비스 중 · Android · Google Play 출시**. 가족과 사진·글·장소를 함께 기록하고 달력과 추억 지도에서 다시 찾아보는 Google Play 출시 Android 앱. [공개 링크 ↗](https://play.google.com/store/apps/details?id=app.dulharu.couple)
 - [MORI CAM](https://tndud2505-ops.github.io/Career_Profile/projects/mori-cam.html) — **서비스 중 · Android · Google Play 정식 출시**. 사진 촬영에 컬러·필름 효과를 적용하고 네컷 사진을 저장·공유하는 Android 카메라 앱. [공개 링크 ↗](https://play.google.com/store/apps/details?id=com.moricam.app&hl=ko&gl=KR) · [앱 소개 ↗](https://mori-cam.tndud2503.chatgpt.site/)
-- [미러루](https://tndud2505-ops.github.io/Career_Profile/projects/mirror-focus.html) — **서비스 중 · Android · Google Play 출시**. 카메라로 눈·눈썹·코·입술을 확대하고 양쪽 눈이나 눈썹을 한 화면에서 비교하는 Android 거울 앱. [공개 링크 ↗](https://play.google.com/store/apps/details?id=kr.suyong.mirrorfocus&hl=ko&gl=KR)
+- [미러루](https://tndud2505-ops.github.io/Career_Profile/projects/mirror-focus.html) — **서비스 중 · Android · Google Play 출시**. 미러루(Mirroru, 기존 화장거울)는 카메라로 눈·눈썹·코·입술을 확대하고 양쪽 눈이나 눈썹을 한 화면에서 비교하는 Android 거울 앱. [공개 링크 ↗](https://play.google.com/store/apps/details?id=kr.suyong.mirrorfocus&hl=ko&gl=KR)
 
 ### 서비스 중지
 
+- [Jira Obsidian](https://tndud2505-ops.github.io/Career_Profile/projects/jira-mini.html) — **서비스 중지 · Jira 앱**. Jira Cloud 이슈의 계층과 연결 관계를 시각화하고, 선행·연관·검증 관계를 직접 추가하는 앱. [과거 사이트 ↗](https://marketplace.atlassian.com/apps/1923219004) · [과거 사이트 ↗](https://tndud2505-ops.github.io/jira-obsidian-support/docs.html)
 - [COTEEPET](https://tndud2505-ops.github.io/Career_Profile/projects/coteepet.html) — **서비스 중지 · 웹 카탈로그**. Codex Pet 캐릭터를 검색하고 9가지 동작 미리보기·패키지 업로드·무료 다운로드를 제공하는 웹 카탈로그. [과거 사이트 ↗](https://coteepet.com/)
 - [EMOTOWN](https://tndud2505-ops.github.io/Career_Profile/projects/emotown.html) — **서비스 중지 · 웹 갤러리**. 디자인 작업용 이모티콘 세트를 검색·분류하고 무료 다운로드와 제작자 이미지·ZIP 업로드를 제공하는 웹 갤러리. [과거 사이트 ↗](https://emotown.com/)
+- [K Stock](https://tndud2505-ops.github.io/Career_Profile/projects/k-stock.html) — **서비스 중지 · 웹 서비스**. 국내 주식의 캔들·거래량·이동평균선과 비교 지표를 함께 보는 상세 차트 중심의 시장 탐색 서비스. [과거 사이트 ↗](https://kstockclock.com/)
 
 ### 서비스 예정
 
@@ -66,7 +66,7 @@ python -m http.server 5180 --bind 127.0.0.1
 - script.js: 모바일 메뉴, 현재 구역 표시, 키보드 프로젝트 분류, 화면 맞춤·원본 확대 보기
 - data/career-public.json: 사이트에 노출하는 공개 프로필·경력·프로젝트 데이터
 - experience/: 회사별 실무 경험 상세 페이지와 공개용 시스템 개념도
-- projects/: K Stock, Train Gallery, Jira Obsidian, USED PICK, 우리여정, MORI CAM, 미러루, COTEEPET, EMOTOWN, Virtual MCU Training Environment, 대화 분석, Doll Toss의 개인 프로젝트 12개 소개와 기존 회사 업무 상세 자료
+- projects/: 트레인갤러리 (Train Gallery), USED PICK, 우리여정, MORI CAM, 미러루, Jira Obsidian, COTEEPET, EMOTOWN, K Stock, Virtual MCU Training Environment, 대화 분석, Doll Toss의 개인 프로젝트 12개 소개와 기존 회사 업무 상세 자료
 - 개인 프로젝트 상세 페이지는 `서비스 소개` → `주요 기능` → `실제 화면` 순서로 구성하며, 개발·배포 단계를 구분합니다.
 - assets/: 실제 프로젝트 화면 캡처
 - 404.html: 잘못된 주소에서 소개·실무 경력·개인 프로젝트로 돌아가는 안내 페이지

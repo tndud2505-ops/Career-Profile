@@ -133,17 +133,6 @@
   ],
   "personalProjects": [
     {
-      "id": "k-stock",
-      "name": "K Stock",
-      "category": "product",
-      "categoryLabel": "제품·서비스",
-      "description": "국내 주식의 캔들·거래량·이동평균선과 비교 지표를 함께 보는 상세 차트 중심의 시장 탐색 서비스",
-      "detailPath": "./projects/k-stock.html",
-      "cardLabel": "웹 서비스",
-      "operationalStatus": "서비스 중",
-      "externalUrl": "https://kstockclock.com/"
-    },
-    {
       "id": "train-gallery",
       "name": "트레인갤러리 (Train Gallery)",
       "category": "product",
@@ -153,18 +142,6 @@
       "cardLabel": "Android · Google Play 출시",
       "operationalStatus": "서비스 중",
       "externalUrl": "https://play.google.com/store/apps/details?id=com.trainingapp.traingallery"
-    },
-    {
-      "id": "jira-opsidian",
-      "name": "Jira Obsidian",
-      "category": "product",
-      "categoryLabel": "제품·서비스",
-      "description": "Jira Cloud 이슈의 계층과 연결 관계를 시각화하고, 선행·연관·검증 관계를 직접 추가하는 앱",
-      "detailPath": "./projects/jira-mini.html",
-      "cardLabel": "Jira 앱",
-      "operationalStatus": "서비스 중",
-      "documentationUrl": "https://tndud2505-ops.github.io/jira-obsidian-support/docs.html",
-      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1923219004"
     },
     {
       "id": "used-market-agent",
@@ -218,6 +195,18 @@
       "playStoreUrl": "https://play.google.com/store/apps/details?id=kr.suyong.mirrorfocus&hl=ko&gl=KR"
     },
     {
+      "id": "jira-opsidian",
+      "name": "Jira Obsidian",
+      "category": "product",
+      "categoryLabel": "제품·서비스",
+      "description": "Jira Cloud 이슈의 계층과 연결 관계를 시각화하고, 선행·연관·검증 관계를 직접 추가하는 앱",
+      "detailPath": "./projects/jira-mini.html",
+      "cardLabel": "Jira 앱",
+      "operationalStatus": "폐기",
+      "documentationUrl": "https://tndud2505-ops.github.io/jira-obsidian-support/docs.html",
+      "marketplaceUrl": "https://marketplace.atlassian.com/apps/1923219004"
+    },
+    {
       "id": "coteepet",
       "name": "COTEEPET",
       "category": "product",
@@ -238,6 +227,17 @@
       "cardLabel": "웹 갤러리",
       "operationalStatus": "폐기",
       "externalUrl": "https://emotown.com/"
+    },
+    {
+      "id": "k-stock",
+      "name": "K Stock",
+      "category": "product",
+      "categoryLabel": "제품·서비스",
+      "description": "국내 주식의 캔들·거래량·이동평균선과 비교 지표를 함께 보는 상세 차트 중심의 시장 탐색 서비스",
+      "detailPath": "./projects/k-stock.html",
+      "cardLabel": "웹 서비스",
+      "operationalStatus": "폐기",
+      "externalUrl": "https://kstockclock.com/"
     },
     {
       "id": "virtual-mcu",
