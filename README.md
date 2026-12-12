@@ -39,9 +39,9 @@ Windows에서는 `run_local_preview.bat`를 더블클릭해도 됩니다. macOS/
 ### 서비스 중지
 
 - [Jira Obsidian](https://tndud2505-ops.github.io/Career_Profile/projects/jira-mini.html) — **서비스 중지 · Jira 앱**. Jira Cloud 이슈의 계층과 연결 관계를 시각화하고, 선행·연관·검증 관계를 직접 추가하는 앱. [과거 사이트 ↗](https://marketplace.atlassian.com/apps/1923219004) · [과거 사이트 ↗](https://tndud2505-ops.github.io/jira-obsidian-support/docs.html)
-- [COTEEPET](https://tndud2505-ops.github.io/Career_Profile/projects/coteepet.html) — **서비스 중지 · 웹 카탈로그**. Codex Pet 캐릭터를 검색하고 9가지 동작 미리보기·패키지 업로드·무료 다운로드를 제공하는 웹 카탈로그. [과거 사이트 ↗](https://coteepet.com/)
-- [EMOTOWN](https://tndud2505-ops.github.io/Career_Profile/projects/emotown.html) — **서비스 중지 · 웹 갤러리**. 디자인 작업용 이모티콘 세트를 검색·분류하고 무료 다운로드와 제작자 이미지·ZIP 업로드를 제공하는 웹 갤러리. [과거 사이트 ↗](https://emotown.com/)
-- [K Stock](https://tndud2505-ops.github.io/Career_Profile/projects/k-stock.html) — **서비스 중지 · 웹 서비스**. 국내 주식의 캔들·거래량·이동평균선과 비교 지표를 함께 보는 상세 차트 중심의 시장 탐색 서비스. [과거 사이트 ↗](https://kstockclock.com/)
+- [COTEEPET](https://tndud2505-ops.github.io/Career_Profile/projects/coteepet.html) — **서비스 중지 · 웹 카탈로그**. Codex Pet 캐릭터를 검색하고 9가지 동작 미리보기·패키지 업로드·무료 다운로드를 제공하는 웹 카탈로그.
+- [EMOTOWN](https://tndud2505-ops.github.io/Career_Profile/projects/emotown.html) — **서비스 중지 · 웹 갤러리**. 디자인 작업용 이모티콘 세트를 검색·분류하고 무료 다운로드와 제작자 이미지·ZIP 업로드를 제공하는 웹 갤러리.
+- [K Stock](https://tndud2505-ops.github.io/Career_Profile/projects/k-stock.html) — **서비스 중지 · 웹 서비스**. 국내 주식의 캔들·거래량·이동평균선과 비교 지표를 함께 보는 상세 차트 중심의 시장 탐색 서비스.
 
 ### 서비스 예정
 
