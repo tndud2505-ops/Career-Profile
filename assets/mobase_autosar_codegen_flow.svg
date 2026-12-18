@@ -1,61 +1,82 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1280" role="img" aria-labelledby="title desc">
-  <title id="title">AUTOSAR 서비스 패턴 코드 생성 흐름</title>
-  <desc id="desc">ECUD ARXML 파싱, ASW 서비스 후보 유추, 공통 패턴 정규화, C 코드 자동 생성의 네 단계 흐름도</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 640" width="1240" height="640" role="img" aria-labelledby="title desc">
+  <title id="title">ARXML 설정에서 C 코드 생성</title>
+  <desc id="desc">CAN 수신 타임아웃을 100 ms로 설정한 예시입니다. ARXML을 분석하고 공통 패턴을 적용해 C 코드의 시간 제한 상수와 조건문을 생성합니다.</desc>
   <defs>
-    <marker id="arrow" viewBox="0 0 12 12" refX="6" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
-      <path d="M2 2 10 6 2 10Z" fill="#376b57" />
-    </marker>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.4" fill="#8d9f92" opacity=".33"/>
+    </pattern>
+    <linearGradient id="code" x2=".85" y2="1">
+      <stop stop-color="#204538"/><stop offset="1" stop-color="#102a24"/>
+    </linearGradient>
+    <linearGradient id="silicon" x2="1" y2="1">
+      <stop stop-color="#518367"/><stop offset="1" stop-color="#204c3c"/>
+    </linearGradient>
+    <filter id="lift" x="-25%" y="-25%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="9" stdDeviation="10" flood-color="#163b2c" flood-opacity=".13"/>
+    </filter>
+    <path id="pins" d="M-35-62v-14m23 14v-14m24 14v-14m23 14v-14" stroke="#486b59" stroke-width="7" stroke-linecap="round"/>
+    <style>
+      text{font-family:'Pretendard','Malgun Gothic','Apple SD Gothic Neo',sans-serif;fill:#183d30}
+      .mono text,.mono{font-family:Consolas,'Liberation Mono',monospace;font-size:25px}
+      .label{font-size:30px;font-weight:700;letter-spacing:-1px}
+      .hint{font-size:21px;fill:#506758;font-weight:600}
+      .xml{fill:#52796b}.lit{fill:#ffd574}.keyword{fill:#94e0b5}
+    </style>
   </defs>
-  <rect width="900" height="1280" fill="#f4f2ec" />
-  <text x="70" y="82" fill="#1e211d" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="42" font-weight="700">AUTOSAR code-generation flow</text>
-  <text x="70" y="126" fill="#657069" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="24">입력 구조를 서비스 모델과 공통 코드 패턴으로 연결</text>
-
-  <g transform="translate(70 180)">
-    <rect width="760" height="190" fill="#faf9f5" stroke="#b9beb8" stroke-width="2" />
-    <text x="34" y="48" fill="#376b57" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700">01 · PARSE</text>
-    <text x="34" y="94" fill="#1e211d" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="34" font-weight="700">ECUD_*.arxml</text>
-    <text x="34" y="140" fill="#657069" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="25">ECU · ASW · 서비스 참조 관계 읽기</text>
-    <path d="M650 42h52l24 24v82h-76Z" fill="none" stroke="#376b57" stroke-width="4" />
-    <path d="M702 42v24h24" fill="none" stroke="#376b57" stroke-width="4" />
+  <rect width="1240" height="640" fill="#f4f6ef"/>
+  <rect width="1240" height="640" fill="url(#grid)"/>
+  <g text-anchor="middle" class="label">
+    <text x="240" y="78">ARXML 설정</text>
+    <text x="593" y="78">패턴 적용</text>
+    <text x="968" y="78">C 코드 생성</text>
   </g>
-
-  <path d="M450 384v54" stroke="#376b57" stroke-width="4" marker-end="url(#arrow)" />
-
-  <g transform="translate(70 452)">
-    <rect width="760" height="190" fill="#faf9f5" stroke="#b9beb8" stroke-width="2" />
-    <text x="34" y="48" fill="#376b57" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700">02 · INFER</text>
-    <text x="34" y="94" fill="#1e211d" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="34" font-weight="700">ASW 서비스 코드 후보 유추</text>
-    <text x="34" y="140" fill="#657069" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="25">ASW 구조와 서비스 참조를 비교해 사용 후보 정리</text>
-    <circle cx="675" cy="92" r="44" fill="none" stroke="#376b57" stroke-width="4" />
-    <path d="m706 123 30 30" stroke="#376b57" stroke-width="6" />
-    <path d="M650 82h50M650 101h34" stroke="#376b57" stroke-width="4" />
+  <g fill="none" stroke="#85a394" stroke-width="3.5" stroke-linejoin="round">
+    <path d="M397 227h65l43 43h47m-155 84h66l42-42h47M640 270h40l43-43h79M640 312h40l43 42h79"/>
+    <path d="M397 291h355" stroke="#29583f" stroke-width="5"/>
+    <path d="m485 280 12 11-12 11m218-22 12 11-12 11" stroke="#29583f" stroke-width="5"/>
   </g>
-
-  <path d="M450 656v54" stroke="#376b57" stroke-width="4" marker-end="url(#arrow)" />
-
-  <g transform="translate(70 724)">
-    <rect width="760" height="238" fill="#faf9f5" stroke="#b9beb8" stroke-width="2" />
-    <text x="34" y="48" fill="#376b57" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700">03 · NORMALIZE</text>
-    <text x="34" y="92" fill="#1e211d" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="34" font-weight="700">공통 패턴 규칙</text>
-    <g font-family="Pretendard, Noto Sans KR, sans-serif" font-size="26" font-weight="600" text-anchor="middle">
-      <rect x="34" y="122" width="164" height="72" fill="#e4ebe6" />
-      <text x="116" y="167" fill="#1e211d">Block</text>
-      <rect x="210" y="122" width="164" height="72" fill="#e4ebe6" />
-      <text x="292" y="167" fill="#1e211d">Message</text>
-      <rect x="386" y="122" width="164" height="72" fill="#e4ebe6" />
-      <text x="468" y="167" fill="#1e211d">Port</text>
-      <rect x="562" y="122" width="164" height="72" fill="#e4ebe6" />
-      <text x="644" y="167" fill="#1e211d">Communication</text>
+  <g filter="url(#lift)">
+    <path d="M68 122H364l68 68v280q0 16-16 16H68q-16 0-16-16V138q0-16 16-16" fill="white" stroke="#9cb4a4" stroke-width="2"/>
+    <path d="M364 122v52q0 16 16 16h52" fill="#dbe9df" stroke="#9cb4a4" stroke-width="2"/>
+  </g>
+  <g class="mono">
+    <text x="80" y="176" font-weight="700">ECUD_*.arxml</text>
+    <path d="M80 204H402" stroke="#d2ded5" stroke-width="2"/>
+    <text x="80" y="252" class="xml">&lt;SHORT-NAME&gt;</text>
+    <text x="110" y="291" font-weight="700">RxTimeout</text>
+    <text x="80" y="330" class="xml">&lt;/SHORT-NAME&gt;</text>
+    <rect x="72" y="356" width="340" height="50" rx="7" fill="#fff1c5"/>
+    <text x="80" y="390" class="xml">&lt;VALUE&gt;<tspan fill="#885300" font-weight="700">100</tspan>&lt;/VALUE&gt;</text>
+  </g>
+  <text x="80" y="453" class="hint">CAN 수신 타임아웃 · 100 ms</text>
+  <g transform="translate(593 291)">
+    <use href="#pins"/><use href="#pins" transform="rotate(90)"/><use href="#pins" transform="rotate(180)"/><use href="#pins" transform="rotate(270)"/>
+    <rect x="-62" y="-62" width="124" height="124" rx="19" fill="url(#silicon)" filter="url(#lift)"/>
+    <rect x="-52" y="-52" width="104" height="104" rx="13" stroke="#92bda1" stroke-width="2" fill="none"/>
+    <circle cx="-39" cy="-39" r="4" fill="#ffd574"/>
+    <path d="m-21-16-17 16 17 16m42-32 17 16-17 16" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M7-24-7 24" stroke="#ffd574" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <g text-anchor="middle" class="hint"><text x="593" y="413">설정 분석</text><text x="593" y="445">서비스 매핑</text></g>
+  <g filter="url(#lift)">
+    <rect x="748" y="122" width="449" height="364" rx="18" fill="url(#code)"/>
+    <path d="M748 203H1197" stroke="#ffffff" stroke-opacity=".18" stroke-width="2"/>
+  </g>
+  <g class="mono">
+    <text x="777" y="174" style="fill:#f5faf5;font-weight:bold">can_rx.c</text>
+    <g fill="#80ad94"><circle cx="1119" cy="162" r="5"/><circle cx="1140" cy="162" r="5"/><circle cx="1161" cy="162" r="5"/></g>
+    <rect x="764" y="227" width="417" height="49" fill="#f3c65e" opacity=".13" rx="7"/>
+    <g style="font-size:25px">
+      <text x="777" y="260" style="fill:white"><tspan class="keyword">#define</tspan> RX_LIMIT_MS <tspan class="lit" font-weight="700">100U</tspan></text>
+      <text x="777" y="325" style="fill:white"><tspan class="keyword">if</tspan> (age_ms &gt;= RX_LIMIT_MS)</text>
+      <text x="777" y="361" style="fill:white">{</text>
+      <text x="808" y="399" style="fill:white">rx_timeout = <tspan class="lit">true</tspan>;</text>
+      <text x="777" y="437" style="fill:white">}</text>
     </g>
   </g>
-
-  <path d="M450 976v54" stroke="#376b57" stroke-width="4" marker-end="url(#arrow)" />
-
-  <g transform="translate(70 1044)">
-    <rect width="760" height="170" fill="#1f2b25" />
-    <text x="34" y="46" fill="#9bc3ad" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700">04 · GENERATE</text>
-    <text x="34" y="92" fill="#ffffff" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="34" font-weight="700">공통 패턴 C 코드 자동 생성</text>
-    <text x="34" y="134" fill="#cad6cf" font-family="ui-monospace, Consolas, monospace" font-size="22">service → port → message → generated code</text>
-  </g>
-  <text x="70" y="1250" fill="#657069" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="20">Public concept diagram · no internal ARXML or source code</text>
+  <path d="M188 486v33q0 14 14 14h904q14 0 14-14v-33" stroke="#ba8c37" stroke-width="2.5" stroke-dasharray="6 6" fill="none"/>
+  <g fill="#c48a27"><circle cx="188" cy="486" r="6"/><circle cx="1120" cy="486" r="6"/></g>
+  <rect x="459" y="509" width="322" height="48" rx="24" fill="#ffe8a4"/>
+  <text x="620" y="542" text-anchor="middle" class="mono" font-weight="700">100 ms → 100U</text>
+  <text x="620" y="600" text-anchor="middle" class="hint">CAN 수신 타임아웃 예시 · 설정과 코드는 설명용으로 단순화했습니다.</text>
 </svg>

@@ -58,3 +58,27 @@ dialog.zoom{padding:0;border:0;max-width:96vw;max-height:94dvh;background:white}
 .bsw-scope {margin:26px 0 0;max-width:64ch;border-top:1px solid var(--line)}
 .bsw-scope dt {margin:0;padding-top:22px;font-size:19px;font-weight:700;color:var(--green)}
 .bsw-scope dd {margin:8px 0 0;padding-bottom:22px;border-bottom:1px solid var(--line);font-size:17px;line-height:1.75}
+
+#code-generation .illustration { background:#f4f6ef; }
+@media (max-width: 760px) {
+  dialog.zoom[open]:has(img[src*="mobase_autosar_codegen_flow"]) {
+    display:flex;
+    flex-direction:column;
+    width:96vw;
+    overflow:auto;
+    background:#f4f6ef;
+  }
+  .zoom img[src*="mobase_autosar_codegen_flow"] {
+    width:760px;
+    max-width:none;
+    max-height:none;
+    flex:none;
+  }
+  .zoom img[src*="mobase_autosar_codegen_flow"] + button {
+    order:-1;
+    position:sticky;
+    left:calc(96vw - 50px);
+    margin-block:4px;
+    flex:none;
+  }
+}
