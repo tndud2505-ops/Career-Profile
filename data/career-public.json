@@ -18,32 +18,42 @@
     {
       "id": "mobase-asec",
       "company": "MOBASE ASEC",
-      "headline": "AUTOSAR BSW 개발·플랫폼 검증 및 개발 도구 구현",
+      "headline": "AUTOSAR 기반 제어기 플랫폼 개발",
       "periodLabel": "2026.01 ~ 현재",
       "role": "플랫폼 설계팀 · R&D · 책임연구원",
-      "summary": "플랫폼 설계팀에서 AUTOSAR BSW를 개발하고 모빌진 플랫폼 모듈의 설정·검증을 수행했습니다. AUTOSAR 자동생성툴과 생성 코드 검증 환경, 프로젝트 대시보드도 개발했습니다.",
+      "summary": "AUTOSAR BSW를 개발하고 모빌진에서 검증한 플랫폼 모듈을 ASW 담당자에게 배포했습니다. 설정 비교부터 코드 생성과 검증, 프로젝트 이력 조회까지 반복 업무를 자동화했습니다.",
       "detailPath": "./experience/mobase-asec.html",
-      "detailLabel": "AUTOSAR BSW·플랫폼 개발 경력 보기",
+      "detailLabel": "BSW 개발과 자동화 도구 살펴보기",
       "projects": [
         {
-          "name": "AUTOSAR BSW 개발",
-          "scope": "플랫폼 설계팀에서 AUTOSAR BSW 개발을 수행했습니다."
+          "name": "모빌진 플랫폼 설정·검증",
+          "scope": "AUTOSAR BSW를 개발하고 모듈 설정을 검증한 뒤 ASW 담당자에게 배포했습니다.",
+          "group": "양산 BSW 개발",
+          "anchor": "mobilgene"
         },
         {
-          "name": "모빌진 기반 플랫폼 개발",
-          "scope": "모빌진(mobilgene)에서 플랫폼 모듈을 설정·검증하고, ASW 담당자에게 배포하여 개발을 지원했습니다."
+          "name": "모빌진 설정 비교 툴",
+          "scope": "두 버전의 ARXML을 비교해 파일과 설정값이 달라진 위치를 표시합니다.",
+          "group": "업무 자동화 및 툴 개발",
+          "anchor": "arxml-compare"
         },
         {
           "name": "AUTOSAR 자동생성툴",
-          "scope": "ARXML의 설정 정보를 분석해 CAN 수신 타임아웃, NVM 상태 관리, I/O 입력 필터 등 공통 C 코드를 생성하고 설정 누락·오류를 검출했습니다."
+          "scope": "ARXML 설정에서 공통 C 코드를 생성하고 누락된 항목과 설정 오류를 찾습니다.",
+          "group": "업무 자동화 및 툴 개발",
+          "anchor": "code-generation"
         },
         {
           "name": "SiL 검증 환경",
-          "scope": "생성 코드에서 테스트 케이스와 실행 인스턴스를 구성하고 WSL·GCC 단위 검증에 연결해, 코드 생성 결과를 반복 검증하도록 구현했습니다."
+          "scope": "생성 코드의 테스트 케이스와 실행 인스턴스를 구성하고 WSL·GCC 단위 검증에 연결했습니다.",
+          "group": "업무 자동화 및 툴 개발",
+          "anchor": "sil-verification"
         },
         {
           "name": "프로젝트 관리 대시보드",
-          "scope": "ASPICE 문서 추적성, Git 이력, CI 결과와 커버리지 추이를 한 화면에서 확인하는 웹 대시보드를 직접 개발했습니다."
+          "scope": "ASPICE 문서 추적성, Git 변경 이력, CI 결과와 커버리지 추이를 한 화면에 모았습니다.",
+          "group": "업무 자동화 및 툴 개발",
+          "anchor": "project-dashboard"
         }
       ],
       "capabilities": [
@@ -66,19 +76,23 @@
       "projects": [
         {
           "name": "SCM Platform 1.0 · 조향 칼럼 제어",
-          "scope": "위치·메모리·승하차 편의 기능을 구현하고 CAN·LIN 통신과 I/O를 검증해 양산했습니다."
+          "scope": "위치·메모리·승하차 편의 기능을 구현하고 CAN·LIN 통신과 I/O를 검증해 양산했습니다.",
+          "anchor": "scm1"
         },
         {
           "name": "SCM Platform 2.0 · 조향 칼럼 제어",
-          "scope": "플랫폼별 기능·설정을 구현하고 AUTOSAR 통합, 담당 모듈의 SiL 검증과 이슈 수정을 수행해 양산했습니다."
+          "scope": "차종별 기능과 설정을 반영하고 AUTOSAR 통합과 담당 모듈의 SiL 검증에 참여해 양산 이슈를 수정했습니다.",
+          "anchor": "scm2"
         },
         {
           "name": "PSU Platform 2.0 · 전동 시트 제어",
-          "scope": "시트 제어·진단·Fail-safe 기능을 구현·검증하고 ASIL-A 기능안전 요구사항에 따른 SCD/SDD 문서를 작성했습니다."
+          "scope": "시트 제어·진단·Fail-safe 기능을 구현·검증하고, ASIL-A 기능안전 대응 2회에서 요구사항·인터페이스 검증 및 SCD/SDD 문서를 담당했습니다.",
+          "anchor": "psu"
         },
         {
           "name": "통합제어기 선행과제",
-          "scope": "시트·램프·카메라의 명령·상태 관리 로직과 제어기 간 통신 인터페이스를 분석·구현·검증했습니다."
+          "scope": "시트·램프·카메라의 명령·상태 관리 로직과 제어기 간 통신 인터페이스를 분석·구현·검증했습니다.",
+          "anchor": "integrated"
         }
       ],
       "capabilities": [
@@ -102,15 +116,18 @@
       "projects": [
         {
           "name": "냉매 밸브 액추에이터 1세대",
-          "scope": "MCU 칩 공급사의 Motor Driver 로직을 분석·적용해 제어 코드를 개발하고, 제품 검증과 공정 매칭을 거쳐 양산했습니다."
+          "scope": "MCU 공급사의 모터 구동 코드를 적용하고 위치 제어 기능과 생산 공정을 검증해 양산했습니다.",
+          "anchor": "valve1"
         },
         {
           "name": "냉매 밸브 액추에이터 2세대",
-          "scope": "MCU 변경에 맞춰 상보형 인버터를 구동하는 Motor Driver SW와 게이트 드라이버 인터페이스를 공동 설계하고, PMSM 제어 코드 구현·디버깅·검증을 거쳐 양산했습니다."
+          "scope": "MCU 변경에 맞춰 모터 구동 SW와 게이트 드라이버 인터페이스를 공동 설계하고 PMSM 제어 기능을 구현해 양산했습니다.",
+          "anchor": "valve2"
         },
         {
           "name": "PT 센서 액추에이터 · 선행",
-          "scope": "온도·압력 조건에서 니들 밸브 목표 위치를 계산·제어하는 로직을 구현하고 시제품 기능을 검증했습니다."
+          "scope": "온도·압력 조건에서 니들 밸브 목표 위치를 계산·제어하는 로직을 구현하고 시제품 기능을 검증했습니다.",
+          "anchor": "pt"
         }
       ],
       "capabilities": [

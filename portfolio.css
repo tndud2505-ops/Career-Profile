@@ -537,3 +537,13 @@ footer{display:flex;justify-content:flex-end;border-top:1px solid var(--line);pa
     font-size: 28px;
   }
 }
+
+#experience .record-bullets strong a {
+  text-decoration: underline;
+  text-decoration-color: #b4b8a7;
+  text-underline-offset: .22em;
+}
+#experience .record-bullets strong a:is(:hover, :focus-visible) {
+  color: var(--green);
+  text-decoration-color: currentColor;
+}

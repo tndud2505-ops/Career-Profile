@@ -18,42 +18,11 @@
       type="image/png"
     />
     <link rel="stylesheet" href="../styles.css?v=20260930e" />
-    <script src="../script.js?v=20260930c" defer></script>
-  </head>
+
+  <link rel="stylesheet" href="../portfolio.css?v=20261218"><link rel="stylesheet" href="../detail-portfolio.css?v=20261218"><script src="../detail-portfolio.js?v=20261218" defer></script></head>
   <body>
     <a class="skip-link" href="#content">본문으로 건너뛰기</a>
-    <header class="site-header">
-      <div class="container header-inner">
-        <a
-          class="brand"
-          href="../index.html#profile"
-          aria-label="김수영 포트폴리오 처음으로"
-        >
-          <span class="brand-mark brand-photo"
-            ><img width="96" height="96"
-              src="../assets/profile-header-thumb.png"
-
-
-              alt=""
-          /></span>
-          <span class="brand-copy"
-            ><strong>김수영</strong
-            ><small>Automotive Software Engineer</small></span
-          >
-        </a>
-        <button
-          class="menu-toggle"
-          type="button"
-          aria-expanded="false"
-          aria-controls="site-menu"
-        >메뉴</button>
-        <nav id="site-menu" class="site-nav" aria-label="주요 메뉴">
-          <a href="../index.html#profile">소개</a>
-          <a href="../index.html#experience" aria-current="page">실무 경력</a>
-          <a href="../index.html#projects">개인 프로젝트</a>
-        </nav>
-      </div>
-    </header>
+    <header class="site-header"><div class="header-inner container"><nav aria-label="주요 메뉴"><a href="../index.html#profile">소개</a><a href="../index.html#projects">개인 프로젝트</a><a href="../index.html#experience" aria-current="page">실무 경력</a><a href="../index.html#activities">외부활동 및 수상경력</a></nav></div></header>
 
     <main id="content" class="case-study case-study--company">
       <div class="container case-breadcrumb"><a href="../index.html#experience">← 실무 경력</a></div>
@@ -82,92 +51,16 @@
         </div>
       </section>
 
-      <section class="container case-section">
-        <h2>개요</h2>
+      <section id="valve1" class="container case-section case-section--evidence">
+        <h2><span class="case-section-label">냉매 밸브 액추에이터 1세대</span>모터 구동 코드 적용과 양산</h2>
         <div class="case-section-content">
-          <p>
-            냉매 밸브 액추에이터 1·2세대의 제어 코드 개발·검증·양산을
-            담당했습니다. 1세대는 MCU 칩 공급사의 Motor Driver 로직을
-            분석·적용했고, 2세대는 새로운 MCU에 맞춰 상보형 인버터 구동용 Motor Driver SW와
-            게이트 드라이버 인터페이스를 공동 설계·구현했습니다.
-          </p>
-          <dl class="case-keyword-rows">
-            <div>
-              <dt>적용 프로젝트</dt>
-              <dd>
-                <ul class="case-keywords">
-                  <li>냉매 밸브 액추에이터 1세대 양산</li>
-                  <li>냉매 밸브 액추에이터 2세대 양산</li>
-                  <li>PT 센서 액추에이터 선행</li>
-                </ul>
-              </dd>
-            </div>
-            <div>
-              <dt>관련 스킬</dt>
-              <dd>
-                <ul class="case-keywords">
-                  <li>LIN·ASW</li>
-                  <li>MCU 주변장치</li>
-                  <li>PWM·Gate Driver</li>
-                  <li>3상 인버터</li>
-                  <li>PMSM</li>
-                  <li>Motor Driver SW</li>
-                  <li>위치 제어</li>
-                  <li>MCU 마이그레이션</li>
-                  <li>HW–SW 디버깅</li>
-                  <li>양산 공정 매칭</li>
-                  <li>요구 사양 분석·기술 협의</li>
-                </ul>
-              </dd>
-            </div>
-          </dl>
-        </div>
-      </section>
-
-      <section class="container case-section case-section--evidence">
-        <h2>
-          <span class="case-section-label">담당 업무</span>
-          MCU / PMSM Control
-        </h2>
-        <div class="case-section-content">
+          <p>MCU 공급사의 Motor Driver 코드를 분석해 액추에이터에 적용했습니다. 목표 위치에 맞춰 모터가 동작하는지 확인하고 생산 공정에 맞춰 조정하며 현장 이슈에 대응했습니다.</p>
           <div class="case-gallery case-gallery--diagram">
             <figure class="case-evidence-figure">
               <figcaption
                 class="case-figure-note case-figure-note--single"
               >
-                <p>
-                  LIN 목표 위치·방향 명령을 MCU 제어 신호로 변환하고, PWM
-                  명령으로 상보형 인버터를 구동하는 Motor Driver SW와 게이트 드라이버 인터페이스를 구성해
-                  PMSM 구동·위치 제어 로직을 구현·디버깅했습니다.
-                </p>
-              </figcaption>
-              <img width="1600" height="900"
-                src="../assets/experience/donga-pmsm-control-flow-20261113.png"
-
-
-                alt="MCU의 PWM 구동 명령이 내장 게이트 드라이버와 상보형 3상 인버터를 거쳐 PMSM을 구동하는 공개용 개념도"
-                loading="lazy"
-              />
-            </figure>
-          </div>
-        </div>
-      </section>
-
-      <section class="container case-section case-section--evidence">
-        <h2>
-          <span class="case-section-label">제품 설명</span>
-          Actuator / Valve
-        </h2>
-        <div class="case-section-content">
-          <div class="case-gallery case-gallery--diagram">
-            <figure class="case-evidence-figure">
-              <figcaption
-                class="case-figure-note case-figure-note--single"
-              >
-                <p>
-                  관 사이에 연결된 액추에이터가 PMSM 회전을 감속 기어와
-                  출력축을 거쳐 밸브 개도로 변환해 냉매 유량을 조절합니다.
-                </p>
+                <p>모터가 회전하면 감속 기어와 출력축을 통해 밸브가 열리거나 닫힙니다. 밸브의 열림 정도에 따라 냉매 유량이 달라집니다.</p>
               </figcaption>
               <img width="1672" height="941"
                 src="../assets/experience/donga-single-flow-valve-actuator-cutaway.jpg"
@@ -181,6 +74,36 @@
         </div>
       </section>
 
+      <section id="valve2" class="container case-section case-section--evidence">
+        <h2><span class="case-section-label">냉매 밸브 액추에이터 2세대</span>MCU 변경에 따른 구동부 재설계</h2>
+        <div class="case-section-content">
+          <p>새 MCU의 주변장치와 출력 구조에 맞춰 상보형 인버터 구동용 SW와 게이트 드라이버 인터페이스를 공동 설계했습니다. PMSM 위치 제어 코드를 구현하고 양산 단계에서 하드웨어와 소프트웨어를 함께 디버깅했습니다.</p>
+          <div class="case-gallery case-gallery--diagram">
+            <figure class="case-evidence-figure">
+              <figcaption
+                class="case-figure-note case-figure-note--single"
+              >
+                <p>LIN으로 받은 목표 위치와 방향을 MCU에서 해석합니다. MCU가 PWM 명령을 게이트 드라이버에 보내면 인버터가 모터를 구동합니다.</p>
+              </figcaption>
+              <img width="1600" height="900"
+                src="../assets/experience/donga-pmsm-control-flow-20261113.png"
+
+
+                alt="MCU의 PWM 구동 명령이 내장 게이트 드라이버와 상보형 3상 인버터를 거쳐 PMSM을 구동하는 공개용 개념도"
+                loading="lazy"
+              />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="pt" class="container case-section case-section--evidence">
+        <h2><span class="case-section-label">PT 센서 액추에이터 · 선행</span>온도·압력에 따른 니들 밸브 제어</h2>
+        <div class="case-section-content">
+          <p>센서 입력을 처리해 온도와 압력 조건에 맞는 니들 밸브의 목표 위치를 계산했습니다. 모터를 해당 위치까지 움직이는 제어 로직을 구현하고 시제품에서 동작을 검증했습니다.</p>
+        </div>
+      </section>
+
       <section class="container">
         <div class="case-cta">
           <a class="button button-primary" href="../index.html#experience"
@@ -189,20 +112,5 @@
         </div>
       </section>
     </main>
-
-    <footer class="site-footer">
-      <div class="container footer-inner">
-        <p>김수영 Portfolio</p>
-        <p>
-          <a href="../index.html#profile">소개</a>
-          <a
-            href="https://github.com/tndud2505-ops"
-            target="_blank"
-            rel="noopener noreferrer"
-            >GitHub<span class="sr-only"> 새 창</span></a
-          >
-        </p>
-      </div>
-    </footer>
   </body>
 </html>
