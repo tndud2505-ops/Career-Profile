@@ -21,37 +21,37 @@
       "headline": "AUTOSAR 기반 제어기 플랫폼 개발",
       "periodLabel": "2026.01 ~ 현재",
       "role": "플랫폼 설계팀 · R&D · 책임연구원",
-      "summary": "양산 제어기용 AUTOSAR BSW를 개발했습니다. 반복 코드 생성과 설정 변경 리뷰를 자동화하고 SiL 검증 환경과 CI/CD 결과 대시보드를 만들었습니다.",
+      "summary": "PSU·SCM의 AUTOSAR 플랫폼 BSW를 개발하고 MKBD 개발을 일부 지원했습니다. 코드 생성과 커밋별 설정 리뷰를 자동화하고 SiL 검증 환경 툴과 CI/CD 결과 대시보드를 개발했습니다.",
       "detailPath": "./experience/mobase-asec.html",
       "detailLabel": "BSW 개발과 자동화 도구 살펴보기",
       "projects": [
         {
-          "name": "AUTOSAR BSW · 모빌진",
-          "scope": "플랫폼 모듈을 설정·검증하고 ASW 개발자에게 배포했습니다.",
+          "name": "플랫폼 BSW 개발",
+          "scope": "PSU와 SCM의 AUTOSAR BSW를 개발하고 MKBD 개발을 일부 지원했습니다.",
           "group": "양산 BSW 개발",
           "anchor": "mobilgene"
         },
         {
-          "name": "AUTOSAR 코드 생성 툴",
-          "scope": "ARXML 설정을 읽어 반복해서 작성하던 공통 C 코드를 생성합니다.",
+          "name": "AUTOSAR 코드 생성 툴 개발",
+          "scope": "ARXML 설정을 분석해 공통 C 코드를 생성하고 설정 오류를 검출하는 툴을 개발했습니다.",
           "group": "업무 자동화 및 툴 개발",
           "anchor": "code-generation"
         },
         {
-          "name": "모빌진 설정 비교 툴",
-          "scope": "CLI로 설정 변경 내역을 리뷰 양식에 자동으로 정리합니다.",
+          "name": "모빌진 설정 비교 툴 개발",
+          "scope": "Git 커밋별 설정 차이를 비교하고 CLI로 변경 내역을 리뷰 양식에 자동 정리했습니다.",
           "group": "업무 자동화 및 툴 개발",
           "anchor": "arxml-compare"
         },
         {
-          "name": "SiL 검증 환경",
-          "scope": "생성된 C 코드를 테스트 케이스별로 실행해 결과를 검증합니다.",
+          "name": "SiL 검증 환경 툴 개발",
+          "scope": "생성 코드로 테스트 케이스를 구성하는 툴을 개발하고 CI/CD에서 실행할 테스트를 작성했습니다.",
           "group": "업무 자동화 및 툴 개발",
           "anchor": "sil-verification"
         },
         {
-          "name": "프로젝트 관리 대시보드",
-          "scope": "CI/CD 실행 결과와 테스트 실패 내역, 커버리지를 한 화면에서 확인합니다.",
+          "name": "프로젝트 관리 대시보드 개발",
+          "scope": "커밋별 CI/CD 테스트 결과와 커버리지, ASPICE 문서 추적성을 한 화면에서 조회하도록 구현했습니다.",
           "group": "업무 자동화 및 툴 개발",
           "anchor": "project-dashboard"
         }

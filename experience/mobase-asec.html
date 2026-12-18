@@ -16,7 +16,7 @@
     />
     <link rel="stylesheet" href="../styles.css?v=20260930e" />
 
-  <link rel="stylesheet" href="../portfolio.css?v=20261218"><link rel="stylesheet" href="../detail-portfolio.css?v=20261218-flow"><script src="../detail-portfolio.js?v=20261218-flow" defer></script></head>
+  <link rel="stylesheet" href="../portfolio.css?v=20261218"><link rel="stylesheet" href="../detail-portfolio.css?v=20261218-bsw"><script src="../detail-portfolio.js?v=20261218-flow" defer></script></head>
   <body>
     <a class="skip-link" href="#content">본문으로 건너뛰기</a>
     <header class="site-header"><div class="header-inner container"><nav aria-label="주요 메뉴"><a href="../index.html#profile">소개</a><a href="../index.html#projects">개인 프로젝트</a><a href="../index.html#experience" aria-current="page">실무 경력</a><a href="../index.html#activities">외부활동 및 수상경력</a></nav></div></header>
@@ -30,13 +30,13 @@
       <div class="work-layout">
         <nav class="work-list" aria-label="담당 업무">
           <h2>양산 BSW 개발</h2>
-          <a href="#mobilgene"><strong>AUTOSAR BSW · 모빌진</strong><span>모듈 설정부터 검증·배포까지</span></a>
+          <a href="#mobilgene"><strong>플랫폼 BSW 개발</strong><span>PSU·SCM 개발 · MKBD 일부 지원</span></a>
 
           <h2>업무 자동화 및 툴 개발</h2>
-          <a href="#code-generation"><strong>AUTOSAR 코드 생성 툴</strong><span>반복되는 C 코드 작성 자동화</span></a>
-          <a href="#arxml-compare"><strong>모빌진 설정 비교 툴</strong><span>CLI로 변경 내역과 리뷰 양식 생성</span></a>
-          <a href="#sil-verification"><strong>SiL 검증 환경</strong><span>생성한 코드의 동작을 반복 검증</span></a>
-          <a href="#project-dashboard"><strong>프로젝트 관리 대시보드</strong><span>CI/CD와 테스트 결과 통합 조회</span></a>
+          <a href="#code-generation"><strong>AUTOSAR 코드 생성 툴 개발</strong><span>반복되는 C 코드 작성 자동화</span></a>
+          <a href="#arxml-compare"><strong>모빌진 설정 비교 툴 개발</strong><span>커밋별 ARXML 비교 · CLI 리뷰 자동화</span></a>
+          <a href="#sil-verification"><strong>SiL 검증 환경 툴 개발</strong><span>생성 코드 검증 · CI/CD 테스트 작성</span></a>
+          <a href="#project-dashboard"><strong>프로젝트 관리 대시보드 개발</strong><span>CI/CD 결과 · 실패 단계 · 커버리지 조회</span></a>
         </nav>
         <section class="reader" aria-label="업무별 상세 설명">
           <div class="controls" hidden>
@@ -45,34 +45,38 @@
             <button type="button" aria-label="다음 업무">›</button>
           </div>
         <article id="mobilgene">
-          <small>AUTOSAR BSW · 모빌진</small>
-          <h2>플랫폼 설정부터 ASW 연동까지</h2>
-          <div class="illustration"><img src="../assets/mobilgene-development-flow.svg" alt="모빌진 설정과 검증, ASW 배포 과정" /></div>
-          <p>양산 제어기용 BSW를 개발하고 모빌진에서 플랫폼 모듈을 설정했습니다. 모듈 동작을 검증한 후 ASW 담당자에게 배포하고 연동을 지원했습니다.</p>
+          <small>양산 제어기</small>
+          <h2>플랫폼 BSW 개발</h2>
+          <dl class="bsw-scope">
+            <dt>PSU · SCM</dt>
+            <dd>전동 시트와 조향 칼럼 제어기의 AUTOSAR BSW를 개발했습니다. 모빌진에서 플랫폼 모듈을 설정·검증하고 ASW 담당자에게 배포해 연동을 지원했습니다.</dd>
+            <dt>MKBD</dt>
+            <dd>플랫폼 BSW 개발을 일부 지원했습니다.</dd>
+          </dl>
         </article>
         <article id="code-generation">
-          <small>AUTOSAR 코드 생성 툴</small>
+          <small>AUTOSAR 코드 생성 툴 개발</small>
           <h2>ARXML에서 공통 C 코드 생성</h2>
           <div class="illustration"><img src="../assets/mobase_autosar_codegen_flow.svg" alt="ARXML 분석부터 공통 C 코드 생성까지" /></div>
           <p>ARXML에서 RTE 이름과 설정을 읽어 CAN 수신 타임아웃, NVM 상태 관리, I/O 입력 필터 코드를 생성합니다. 설정 누락과 오류도 검출하는 웹 도구로 개발해 시제품에 적용했습니다.</p><a class="more" href="../projects/mobase-autosar-codegen.html">구현 상세 보기 →</a>
         </article>
         <article id="arxml-compare">
-          <small>모빌진 설정 비교 툴</small>
-          <h2>설정 변경 전후를 리뷰 양식으로 정리</h2>
-          <div class="illustration"><div class="diff-example"><small>ARXML 변경 리뷰 양식 예시</small><table><thead><tr><th>설정 항목</th><th>기준</th><th>변경</th></tr></thead><tbody><tr><th>소프트웨어 버전</th><td>1.0</td><td><mark>1.1</mark></td></tr><tr><th>입력 필터</th><td>기존값</td><td><mark>변경값</mark></td></tr></tbody></table><small>설명을 위한 가상 데이터</small></div></div>
-          <p>기준 폴더와 변경 폴더의 ARXML을 비교해 추가·삭제된 파일과 달라진 설정값을 찾습니다. CLI에서 비교 결과를 리뷰 양식으로 자동 정리해 검토자가 변경 전후의 값을 바로 대조할 수 있게 했습니다.</p>
+          <small>모빌진 설정 비교 툴 개발</small>
+          <h2>커밋별 설정 변경 리뷰 자동화</h2>
+          <div class="illustration"><img src="../assets/mobase-arxml-compare.png" alt="모빌진 ARXML 설정 비교 툴의 좌우 트리와 변경 항목 표시. 내부 파일명과 설정값은 비공개 처리했습니다." /></div>
+          <p>두 Git 커밋의 ARXML을 대조해 추가·삭제된 파일과 변경된 설정값을 표시하는 툴을 개발했습니다. CLI와 연동해 변경 항목과 이전 값, 변경 후 값을 리뷰 양식에 자동으로 정리했습니다.</p>
         </article>
         <article id="sil-verification">
-          <small>SiL 검증 환경</small>
-          <h2>생성 코드에서 테스트 케이스 구성</h2>
+          <small>SiL 검증 환경 툴 개발</small>
+          <h2>생성 코드 검증과 CI/CD 테스트</h2>
           <div class="illustration"><img src="../assets/mobase_sil_code_import_test_generation.png" alt="생성 코드를 불러와 테스트 케이스를 구성하는 화면" /></div>
-          <p>생성 코드에서 RTE, 메시지, 구조체, Runnable 정보를 추출해 실행 인스턴스를 구성했습니다. 테스트 케이스를 SiL 환경과 WSL·GCC 단위 테스트에 연결해 산출물을 반복 검증했습니다.</p><a class="more" href="../projects/mobase-sil.html">구현 상세 보기 →</a>
+          <p>생성된 C 코드에서 RTE·메시지·구조체·Runnable 정보를 추출해 테스트 케이스와 실행 인스턴스를 구성하는 SiL 검증 환경 툴을 개발했습니다. WSL·GCC 단위 검증을 연동하고 CI/CD에서 반복 실행할 테스트를 작성했습니다.</p><a class="more" href="../projects/mobase-sil.html">구현 상세 보기 →</a>
         </article>
         <article id="project-dashboard">
-          <small>프로젝트 관리 대시보드</small>
+          <small>프로젝트 관리 대시보드 개발</small>
           <h2>실패한 테스트와 변경 이력 추적</h2>
           <div class="illustration"><img src="../assets/mobase_dashboard_git_ci_integration.png" alt="Git 이력과 CI 결과를 함께 보는 화면" /></div>
-          <p>Git 변경 이력과 CI/CD 실행 결과를 연결했습니다. 실패한 단계와 테스트 목록, 커버리지 추이를 한 화면에서 확인하고 ASPICE 문서 간 추적 관계도 조회할 수 있습니다.</p><a class="more" href="../projects/mobase-ci-dashboard.html">구현 상세 보기 →</a>
+          <p>Git 커밋을 선택하면 해당 CI/CD 실행에서 실패한 단계와 테스트 목록, 커버리지 추이를 한 화면에 보여주는 웹 대시보드를 개발했습니다. ASPICE 문서 간 추적 관계도 함께 조회할 수 있습니다.</p><a class="more" href="../projects/mobase-ci-dashboard.html">구현 상세 보기 →</a>
         </article>
         </section>
       </div>

@@ -36,12 +36,6 @@
 .flow li{padding:8px;background:#edf1e9;border-radius:5px;position:relative}
 .flow li+li{margin-top:22px}
 .flow li+li:before{content:'↓';position:absolute;top:-22px;left:50%;transform:translateX(-50%)}
-.diff-example{width:86%}
-.diff-example table{margin:15px 0;border-collapse:collapse;width:100%;text-align:left}
-.diff-example th,.diff-example td{padding:12px 8px;border-bottom:1px solid var(--line)}
-.diff-example thead{background:var(--stage)}
-.diff-example mark{background:#fff0bd;color:inherit;padding:2px}
-.diff-example small:last-child{font-weight:400;color:var(--muted)}
 dialog.zoom{padding:0;border:0;max-width:96vw;max-height:94dvh;background:white}
 .zoom::backdrop{background:#172219bc}
 .zoom img{max-height:92dvh;max-width:95vw;object-fit:contain}
@@ -57,8 +51,10 @@ dialog.zoom{padding:0;border:0;max-width:96vw;max-height:94dvh;background:white}
  .reader h2{margin:8px 0 14px}
  .reader p{font-size:16px}
  .illustration{height:clamp(260px,68vw,390px)}
- .diff-example{font-size:13px;width:93%}
- .diff-example th,.diff-example td{padding:9px 4px}
  .work-list a+h2{margin-top:18px}
  .site-header .header-inner{min-height:70px}
 }
+
+.bsw-scope {margin:26px 0 0;max-width:64ch;border-top:1px solid var(--line)}
+.bsw-scope dt {margin:0;padding-top:22px;font-size:19px;font-weight:700;color:var(--green)}
+.bsw-scope dd {margin:8px 0 0;padding-bottom:22px;border-bottom:1px solid var(--line);font-size:17px;line-height:1.75}
