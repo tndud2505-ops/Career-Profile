@@ -19,140 +19,75 @@
     />
     <link rel="stylesheet" href="../styles.css?v=20260930e" />
 
-  <link rel="stylesheet" href="../portfolio.css?v=20261218"><link rel="stylesheet" href="../detail-portfolio.css?v=20261218"><script src="../detail-portfolio.js?v=20261218" defer></script></head>
+  <link rel="stylesheet" href="../portfolio.css?v=20261218"><link rel="stylesheet" href="../detail-portfolio.css?v=20261218-flow"><script src="../detail-portfolio.js?v=20261218-flow" defer></script></head>
   <body>
     <a class="skip-link" href="#content">본문으로 건너뛰기</a>
     <header class="site-header"><div class="header-inner container"><nav aria-label="주요 메뉴"><a href="../index.html#profile">소개</a><a href="../index.html#projects">개인 프로젝트</a><a href="../index.html#experience" aria-current="page">실무 경력</a><a href="../index.html#activities">외부활동 및 수상경력</a></nav></div></header>
 
-    <main id="content" class="case-study case-study--company">
-      <div class="container case-breadcrumb"><a href="../index.html#experience">← 실무 경력</a></div>
-      <section class="case-hero case-hero--profile">
-        <div class="container case-hero-grid">
-          <div class="case-hero-heading">
-            <p class="case-hero-kicker">경력 사항</p>
-            <h1>LS Automotive</h1>
-            <p class="case-hero-subtitle">SCM·PSU 제어 ASW</p>
+    <main class="container work" id="content">
+      <a class="return" href="../index.html#experience">← 실무 경력</a>
+      <header class="work-intro">
+        <div><h1>LS Automotive</h1><p>SCM과 PSU의 제어 SW 개발</p></div>
+        <div>2023.10 ~ 2026.01 · 2년 4개월<br>전장 SW 설계팀 · 연구원</div>
+      </header>
+      <div class="work-layout">
+        <nav class="work-list" aria-label="담당 업무">
+          <h2>양산 제어기</h2>
+          <a href="#scm1"><strong>SCM · 조향 칼럼</strong><span>1.0 통신·I/O 검증 · 2.0 담당 모듈 SiL</span></a>
+          <a href="#psu"><strong>PSU · 전동 시트</strong><span>시트 위치·진단 · ASIL-A 기능안전</span></a>
+
+          <h2>SCM · PSU 공통 개발 과정</h2>
+          <a href="#model"><strong>모델 설계와 MiL 검증</strong><span>MATLAB/Simulink · Test Harness</span></a>
+          <a href="#arxml"><strong>AUTOSAR 매핑</strong><span>모델 인터페이스를 ARXML로 내보내기</span></a>
+          <a href="#integration"><strong>모빌진 통합</strong><span>실제 제어기에서 HW·SW 연동 확인</span></a>
+
+          <h2>선행 개발</h2>
+          <a href="#integrated"><strong>통합제어기</strong><span>시트·램프·카메라 명령과 상태 관리</span></a>
+        </nav>
+        <section class="reader" aria-label="업무별 상세 설명">
+          <div class="controls" hidden>
+            <span aria-live="polite"></span>
+            <button type="button" aria-label="이전 업무">‹</button>
+            <button type="button" aria-label="다음 업무">›</button>
           </div>
-          <dl class="case-meta case-meta--hero">
-
-            <div>
-              <dt>기간</dt>
-              <dd>2023.10–2026.01 · 2년 4개월</dd>
-            </div>
-            <div>
-              <dt>역할</dt>
-              <dd>전장 SW 설계팀 · 연구원</dd>
-            </div>
-            <div>
-              <dt>분야</dt>
-              <dd>SCM · PSU · AUTOSAR · MATLAB/Simulink</dd>
-            </div>
-          </dl>
-        </div>
-      </section>
-
-      <section id="scm1" class="container case-section case-section--evidence">
-        <h2><span class="case-section-label">SCM Platform 1.0</span>조향 칼럼 제어</h2>
-        <div class="case-section-content">
-          <p>운전자가 저장한 칼럼 위치와 승하차 조건에 따라 이동 방향과 복귀 동작을 구현했습니다. 차종별 사양을 적용한 뒤 CAN·LIN 메시지와 실제 입출력 신호를 확인해 양산했습니다.</p>
-        </div>
-      </section>
-
-      <section id="scm2" class="container case-section case-section--evidence">
-        <h2><span class="case-section-label">SCM Platform 2.0</span>AUTOSAR 통합과 검증</h2>
-        <div class="case-section-content">
-          <p>차종별 기능과 설정을 모듈에 반영했습니다. 담당 모듈의 SiL 검증에 참여하고 통합 과정에서 발생한 SW 이슈를 수정했습니다.</p>
-          <div class="case-gallery case-gallery--diagram">
-            <figure class="case-evidence-figure">
-              <figcaption class="case-figure-note">
-                <strong>01 · REQ → MATLAB/Simulink → MiL</strong>
-                <p>
-                  요구 사양을 MATLAB/Simulink에서 동작·상태·조건으로
-                  설계하고 Test Harness 기반 MiL 환경에서 검증했습니다.
-                </p>
-              </figcaption>
-              <img width="1774" height="887"
-                src="../assets/experience/ls-req-matlab-mil.jpg"
-
-
-                alt="요구 사양을 MATLAB Simulink 기반 ASW 모델로 설계하고 Data Inspector 파형을 이용해 MiL 검증을 수행하는 흐름"
-                loading="lazy"
-              />
-            </figure>
-            <figure class="case-evidence-figure">
-              <figcaption class="case-figure-note">
-                <strong>02 · MATLAB/Simulink → ARXML</strong>
-                <p>
-                  MATLAB의 AUTOSAR Blockset에서 Port·Runnable·Event·Interface를
-                  RTE 흐름에 맞게 매핑해 ARXML을 생성했습니다.
-                </p>
-              </figcaption>
-              <img width="1672" height="941"
-                src="../assets/experience/ls-matlab-arxml-export.jpg"
-
-
-                alt="MATLAB Simulink ASW 모델의 Port Runnable Event Interface를 AUTOSAR Blockset에서 매핑하고 ARXML 파일로 내보내는 흐름"
-                loading="lazy"
-              />
-            </figure>
-            <figure class="case-evidence-figure">
-              <figcaption class="case-figure-note">
-                <strong>03 · ARXML → mobilgene</strong>
-                <p>
-                  ARXML을 mobilgene에 마이그레이션·매핑해 평가하고 반복 연계
-                  작업을 Python으로 자동화했습니다. 실제 제어기에서는 기능,
-                  인터페이스와 HW–SW 이슈를 디버깅했습니다.
-                </p>
-              </figcaption>
-              <img width="1668" height="943"
-                src="../assets/experience/ls-arxml-mobilgene-integration-v3.jpg"
-
-
-                alt="MATLAB에서 생성한 ARXML을 mobilgene 환경에 연계하고 ASW RTE 인터페이스와 제어기 소프트웨어 구조를 구성하는 흐름"
-                loading="lazy"
-              />
-            </figure>
-          </div>
-        </div>
-      </section>
-
-      <section id="psu" class="container case-section case-section--evidence">
-        <h2><span class="case-section-label">PSU Platform 2.0</span>전동 시트 제어</h2>
-        <div class="case-section-content">
-          <p>시트 이동과 진단, 고장 시 안전 동작을 구현했습니다. ASIL-A 요구사항과 인터페이스를 검증하고 SCD/SDD 문서를 작성했습니다.</p>
-          <div class="case-gallery case-gallery--diagram">
-            <figure class="case-evidence-figure">
-              <figcaption
-                class="case-figure-note case-figure-note--single"
-              >
-                <p>승하차 편의 기능에서 SCM은 조향 칼럼을, PSU는 운전석 시트를 움직입니다. 하차할 때는 공간을 확보하고 승차할 때는 각각 저장된 위치로 복귀합니다.</p>
-              </figcaption>
-              <img width="1672" height="941"
-                src="../assets/experience/ls-ims-easy-access-scm-psu.jpg"
-
-
-                alt="SCM과 PSU의 승·하차 편의 동작을 설명하는 제품 동작 이미지"
-                loading="lazy"
-              />
-            </figure>
-          </div>
-        </div>
-      </section>
-
-      <section id="integrated" class="container case-section case-section--evidence">
-        <h2><span class="case-section-label">통합제어기 선행과제</span>시트·램프·카메라 제어</h2>
-        <div class="case-section-content">
-          <p>여러 장치의 상태를 수집하고 각 제어기에 명령을 전달하는 로직을 구현했습니다. 제어기 사이의 통신 인터페이스를 분석하고 명령에 따라 장치 상태가 바뀌는지 검증했습니다.</p>
-        </div>
-      </section>
-
-      <section class="container">
-        <div class="case-cta">
-          <a class="button button-primary" href="../index.html#experience"
-            >실무 경력으로 돌아가기 <span aria-hidden="true">→</span></a
-          >
-        </div>
-      </section>
+        <article id="scm1">
+          <small>SCM · 조향 칼럼</small>
+          <h2>칼럼 위치 기억과 승하차 동작</h2>
+          <div class="illustration"><img src="../assets/experience/ls-ims-easy-access-scm-psu.jpg" alt="승하차 시 칼럼과 시트의 이동 방향" /></div>
+          <p>칼럼 위치를 기억하고 승하차 시 이동·복귀하는 기능을 구현했습니다. 1.0은 CAN·LIN 통신과 I/O를 검증했고, 2.0은 차종별 기능을 반영해 담당 모듈의 SiL 검증과 이슈 수정에 참여했습니다.</p>
+        </article>
+        <article id="psu">
+          <small>PSU · 전동 시트</small>
+          <h2>시트 제어와 기능안전 검증</h2>
+          <div class="illustration"><ol class="flow"><li>시트 제어 요구사항</li><li>위치·메모리 동작 설계</li><li>진단·Fail-safe 검증</li><li>SCD / SDD 작성</li></ol></div>
+          <p>시트의 위치·메모리와 승하차 기능을 구현하고 고장 진단과 Fail-safe 동작을 검증했습니다. ASIL-A 기능안전 대응 과정에서 요구사항과 인터페이스를 검증하고 SCD/SDD 문서를 작성했습니다.</p>
+        </article>
+        <article id="model">
+          <small>모델 설계와 MiL 검증</small>
+          <h2>요구사항을 모델로 구현하고 검증</h2>
+          <div class="illustration"><img src="../assets/experience/ls-req-matlab-mil.jpg" alt="요구사항에서 모델 설계와 MiL 검증까지" /></div>
+          <p>두 제어기의 요구사항을 동작 조건과 상태 전이로 나눠 모델로 설계했습니다. Test Harness에서 입력 조건을 바꾸며 모델 출력이 사양에 맞는지 확인했습니다.</p>
+        </article>
+        <article id="arxml">
+          <small>AUTOSAR 매핑</small>
+          <h2>Simulink 모델을 ARXML로 변환</h2>
+          <div class="illustration"><img src="../assets/experience/ls-matlab-arxml-export.jpg" alt="Simulink 모델에서 ARXML 생성" /></div>
+          <p>AUTOSAR Blockset으로 모델의 Port, Runnable, Event, Interface를 RTE 흐름에 맞게 매핑하고 ARXML을 생성했습니다.</p>
+        </article>
+        <article id="integration">
+          <small>모빌진 통합</small>
+          <h2>모빌진에서 실제 제어기까지</h2>
+          <div class="illustration"><img src="../assets/experience/ls-arxml-mobilgene-integration-v3.jpg" alt="ARXML을 모빌진에 통합하는 과정" /></div>
+          <p>ARXML을 모빌진에 통합하고 실제 제어기에서 신호와 인터페이스를 확인했습니다. 반복되는 연계 작업을 Python으로 자동화하고 회로와 SW의 동작을 함께 보며 이슈를 수정했습니다.</p>
+        </article>
+        <article id="integrated">
+          <small>통합제어기</small>
+          <h2>여러 장치의 상태와 명령 관리</h2>
+          <div class="illustration"><ol class="flow"><li>시트 · 램프 · 카메라</li><li>상태 수집</li><li>통합제어기 명령 전달</li><li>장치별 응답 확인</li></ol></div>
+          <p>여러 장치의 상태를 모니터링하고 각 제어기에 명령을 전달하는 로직을 구현했습니다. 통신 인터페이스를 분석하고 명령에 따라 장치 상태가 바뀌는지 검증했습니다.</p>
+        </article>
+        </section>
+      </div>
     </main>
   </body>
 </html>

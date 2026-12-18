@@ -16,149 +16,66 @@
     />
     <link rel="stylesheet" href="../styles.css?v=20260930e" />
 
-  <link rel="stylesheet" href="../portfolio.css?v=20261218"><link rel="stylesheet" href="../detail-portfolio.css?v=20261218"><script src="../detail-portfolio.js?v=20261218" defer></script></head>
+  <link rel="stylesheet" href="../portfolio.css?v=20261218"><link rel="stylesheet" href="../detail-portfolio.css?v=20261218-flow"><script src="../detail-portfolio.js?v=20261218-flow" defer></script></head>
   <body>
     <a class="skip-link" href="#content">본문으로 건너뛰기</a>
     <header class="site-header"><div class="header-inner container"><nav aria-label="주요 메뉴"><a href="../index.html#profile">소개</a><a href="../index.html#projects">개인 프로젝트</a><a href="../index.html#experience" aria-current="page">실무 경력</a><a href="../index.html#activities">외부활동 및 수상경력</a></nav></div></header>
 
-    <main id="content" class="case-study case-study--company">
-      <div class="container case-breadcrumb"><a href="../index.html#experience">← 실무 경력</a></div>
-      <section class="case-hero case-hero--profile">
-        <div class="container case-hero-grid">
-          <div class="case-hero-heading">
-            <p class="case-hero-kicker">경력 사항</p>
-            <h1>MOBASE ASEC</h1>
-            <p class="case-hero-subtitle">AUTOSAR 기반 제어기 플랫폼 개발</p>
+    <main class="container work" id="content">
+      <a class="return" href="../index.html#experience">← 실무 경력</a>
+      <header class="work-intro">
+        <div><h1>MOBASE ASEC</h1><p>양산 BSW 개발과 업무 자동화</p></div>
+        <div>2026.01 ~ 현재<br>플랫폼 설계팀 · R&amp;D · 책임연구원</div>
+      </header>
+      <div class="work-layout">
+        <nav class="work-list" aria-label="담당 업무">
+          <h2>양산 BSW 개발</h2>
+          <a href="#mobilgene"><strong>AUTOSAR BSW · 모빌진</strong><span>모듈 설정부터 검증·배포까지</span></a>
+
+          <h2>업무 자동화 및 툴 개발</h2>
+          <a href="#code-generation"><strong>AUTOSAR 코드 생성 툴</strong><span>반복되는 C 코드 작성 자동화</span></a>
+          <a href="#arxml-compare"><strong>모빌진 설정 비교 툴</strong><span>CLI로 변경 내역과 리뷰 양식 생성</span></a>
+          <a href="#sil-verification"><strong>SiL 검증 환경</strong><span>생성한 코드의 동작을 반복 검증</span></a>
+          <a href="#project-dashboard"><strong>프로젝트 관리 대시보드</strong><span>CI/CD와 테스트 결과 통합 조회</span></a>
+        </nav>
+        <section class="reader" aria-label="업무별 상세 설명">
+          <div class="controls" hidden>
+            <span aria-live="polite"></span>
+            <button type="button" aria-label="이전 업무">‹</button>
+            <button type="button" aria-label="다음 업무">›</button>
           </div>
-          <dl class="case-meta case-meta--hero">
-
-            <div>
-              <dt>기간</dt>
-              <dd>2026.01–현재</dd>
-            </div>
-            <div>
-              <dt>역할</dt>
-              <dd>플랫폼 설계팀 · R&amp;D · 책임연구원</dd>
-            </div>
-            <div>
-              <dt>분야</dt>
-              <dd>AUTOSAR BSW · mobilgene · ARXML · Python · WSL/GCC</dd>
-            </div>
-          </dl>
-        </div>
-      </section>
-
-      <section id="mobilgene" class="container case-section case-section--evidence">
-        <h2><span class="case-section-label">양산 BSW 개발</span>모빌진 플랫폼 설정·검증</h2>
-        <div class="case-section-content">
-
-          <p>양산 제어기용 AUTOSAR BSW를 개발했습니다. 모빌진에서 플랫폼 모듈을 설정한 뒤 동작을 검증하고, 배포한 플랫폼을 ASW 담당자가 연동할 때 기술 지원을 맡았습니다.</p>
-    <figure class="mobilgene-figure">
-      <img src="../assets/mobilgene-development-flow.svg" width="640" height="700" alt="플랫폼 개발 업무 개념도: mobilgene에서 모듈 설정, 검증, ASW 담당자에게 배포 및 개발 지원. mobilgene 제품 자체의 개발이 아닙니다." loading="eager">
-    </figure>
-        </div>
-      </section>
-
-      <section id="arxml-compare" class="container case-section case-section--evidence">
-        <h2><span class="case-section-label">업무 자동화 및 툴 개발</span>모빌진 설정 비교 툴</h2>
-        <div class="case-section-content">
-          <p>기준 폴더와 비교 폴더를 열면 두 버전의 ARXML 파일과 하위 설정 항목이 좌우에 나란히 표시됩니다. 한쪽에만 있는 파일과 값이 바뀐 항목을 구분하고, 항목을 선택하면 화면 하단에서 변경 전후의 값을 확인할 수 있도록 만들었습니다.</p>
-        </div>
-      </section>
-
-      <section id="code-generation" class="container case-section case-section--evidence">
-        <h2><span class="case-section-label">업무 자동화 및 툴 개발</span>AUTOSAR 자동생성툴</h2>
-        <div class="case-section-content">
-
-          <div class="case-gallery case-gallery--diagram">
-            <figure
-              class="case-evidence-figure case-evidence-figure--portrait"
-            >
-              <figcaption
-                class="case-figure-note case-figure-note--single"
-              >
-                <p>CAN 수신 타임아웃, NVM 상태 관리, I/O 입력 필터는 설정에 따라 비슷한 코드가 반복됩니다. ARXML에서 RTE 이름과 설정값을 읽어 이 로직을 C 코드로 만드는 웹 도구를 개발해 시제품에 적용했습니다.</p>
-                <a
-                  class="text-link case-project-detail-link"
-                  href="../projects/mobase-autosar-codegen.html"
-                  >프로젝트 상세 보기 <span aria-hidden="true">→</span></a
-                >
-              </figcaption>
-              <img
-                src="../assets/mobase_autosar_codegen_flow.svg"
-                width="900"
-                height="1280"
-                alt="ECUD ARXML 파싱, ASW 서비스 후보 유추, 공통 패턴 정규화와 C 코드 자동 생성으로 이어지는 개발 흐름"
-                loading="eager"
-              />
-            </figure>
-          </div>
-        </div>
-      </section>
-
-      <section id="sil-verification" class="container case-section case-section--evidence">
-        <h2><span class="case-section-label">업무 자동화 및 툴 개발</span>SiL 검증 환경</h2>
-        <div class="case-section-content">
-
-          <div class="case-gallery case-gallery--diagram">
-            <figure class="case-evidence-figure">
-              <figcaption
-                class="case-figure-note case-figure-note--single"
-              >
-                <p>자동생성툴이 만든 코드를 다시 검증할 수 있도록 RTE, 메시지, 구조체, Runnable을 실행 인스턴스로 구성했습니다. 테스트 케이스별 입력과 실행 조건을 설정하고 WSL에서 GCC로 단위 테스트를 반복 실행하도록 연결했습니다.</p>
-                <a
-                  class="text-link case-project-detail-link"
-                  href="../projects/mobase-sil.html"
-                  >프로젝트 상세 보기 <span aria-hidden="true">→</span></a
-                >
-              </figcaption>
-              <img width="1919" height="1003"
-                src="../assets/mobase_sil_code_import_test_generation.png"
-
-
-                alt="생성 코드의 바인딩을 불러오고 인스턴스별 주기, 입력과 반환 조건을 구성하는 SiL 검증 화면"
-                loading="eager"
-              />
-            </figure>
-          </div>
-        </div>
-      </section>
-
-      <section id="project-dashboard" class="container case-section case-section--evidence">
-        <h2><span class="case-section-label">업무 자동화 및 툴 개발</span>프로젝트 관리 대시보드</h2>
-        <div class="case-section-content">
-
-          <div class="case-gallery case-gallery--diagram">
-            <figure class="case-evidence-figure">
-              <figcaption
-                class="case-figure-note case-figure-note--single"
-              >
-                <p>CI에서 실패한 단계와 테스트 목록을 확인하고 같은 화면에서 Git 커밋과 커버리지 변화를 살펴볼 수 있게 했습니다. ASPICE 문서 간 추적 관계도 함께 조회하도록 구현했습니다.</p>
-                <a
-                  class="text-link case-project-detail-link"
-                  href="../projects/mobase-ci-dashboard.html"
-                  >프로젝트 상세 보기 <span aria-hidden="true">→</span></a
-                >
-              </figcaption>
-              <img width="1914" height="904"
-                src="../assets/mobase_dashboard_git_ci_integration.png"
-
-
-                alt="Git 브랜치와 커밋, 태그 정보, 모듈별 CI 결과와 실패 단계를 함께 보여주는 프로젝트 관리 화면"
-                loading="eager"
-              />
-            </figure>
-          </div>
-        </div>
-      </section>
-
-      <section class="container">
-        <div class="case-cta">
-          <a class="button button-primary" href="../index.html#experience"
-            >실무 경력으로 돌아가기 <span aria-hidden="true">→</span></a
-          >
-        </div>
-      </section>
+        <article id="mobilgene">
+          <small>AUTOSAR BSW · 모빌진</small>
+          <h2>플랫폼 설정부터 ASW 연동까지</h2>
+          <div class="illustration"><img src="../assets/mobilgene-development-flow.svg" alt="모빌진 설정과 검증, ASW 배포 과정" /></div>
+          <p>양산 제어기용 BSW를 개발하고 모빌진에서 플랫폼 모듈을 설정했습니다. 모듈 동작을 검증한 후 ASW 담당자에게 배포하고 연동을 지원했습니다.</p>
+        </article>
+        <article id="code-generation">
+          <small>AUTOSAR 코드 생성 툴</small>
+          <h2>ARXML에서 공통 C 코드 생성</h2>
+          <div class="illustration"><img src="../assets/mobase_autosar_codegen_flow.svg" alt="ARXML 분석부터 공통 C 코드 생성까지" /></div>
+          <p>ARXML에서 RTE 이름과 설정을 읽어 CAN 수신 타임아웃, NVM 상태 관리, I/O 입력 필터 코드를 생성합니다. 설정 누락과 오류도 검출하는 웹 도구로 개발해 시제품에 적용했습니다.</p><a class="more" href="../projects/mobase-autosar-codegen.html">구현 상세 보기 →</a>
+        </article>
+        <article id="arxml-compare">
+          <small>모빌진 설정 비교 툴</small>
+          <h2>설정 변경 전후를 리뷰 양식으로 정리</h2>
+          <div class="illustration"><div class="diff-example"><small>ARXML 변경 리뷰 양식 예시</small><table><thead><tr><th>설정 항목</th><th>기준</th><th>변경</th></tr></thead><tbody><tr><th>소프트웨어 버전</th><td>1.0</td><td><mark>1.1</mark></td></tr><tr><th>입력 필터</th><td>기존값</td><td><mark>변경값</mark></td></tr></tbody></table><small>설명을 위한 가상 데이터</small></div></div>
+          <p>기준 폴더와 변경 폴더의 ARXML을 비교해 추가·삭제된 파일과 달라진 설정값을 찾습니다. CLI에서 비교 결과를 리뷰 양식으로 자동 정리해 검토자가 변경 전후의 값을 바로 대조할 수 있게 했습니다.</p>
+        </article>
+        <article id="sil-verification">
+          <small>SiL 검증 환경</small>
+          <h2>생성 코드에서 테스트 케이스 구성</h2>
+          <div class="illustration"><img src="../assets/mobase_sil_code_import_test_generation.png" alt="생성 코드를 불러와 테스트 케이스를 구성하는 화면" /></div>
+          <p>생성 코드에서 RTE, 메시지, 구조체, Runnable 정보를 추출해 실행 인스턴스를 구성했습니다. 테스트 케이스를 SiL 환경과 WSL·GCC 단위 테스트에 연결해 산출물을 반복 검증했습니다.</p><a class="more" href="../projects/mobase-sil.html">구현 상세 보기 →</a>
+        </article>
+        <article id="project-dashboard">
+          <small>프로젝트 관리 대시보드</small>
+          <h2>실패한 테스트와 변경 이력 추적</h2>
+          <div class="illustration"><img src="../assets/mobase_dashboard_git_ci_integration.png" alt="Git 이력과 CI 결과를 함께 보는 화면" /></div>
+          <p>Git 변경 이력과 CI/CD 실행 결과를 연결했습니다. 실패한 단계와 테스트 목록, 커버리지 추이를 한 화면에서 확인하고 ASPICE 문서 간 추적 관계도 조회할 수 있습니다.</p><a class="more" href="../projects/mobase-ci-dashboard.html">구현 상세 보기 →</a>
+        </article>
+        </section>
+      </div>
     </main>
   </body>
 </html>
