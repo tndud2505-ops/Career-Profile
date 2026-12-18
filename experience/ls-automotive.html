@@ -6,7 +6,7 @@
     <title>LS Automotive SCM·PSU 제어 ASW | 김수영 Portfolio</title>
     <meta
       name="description"
-      content="SCM Platform 1.0·2.0의 기능 구현·검증·양산, MATLAB/Simulink 기반 MiL과 담당 모듈 SiL 검증, AUTOSAR 통합 및 PSU SCD/SDD 문서 작성 경력입니다."
+      content="SCM 1.0과 2.0 모두 차종별 사양에 맞춰 조향 칼럼 제어 SW를 설계·개발하고 담당 모듈의 SiL 검증을 수행했습니다. PSU에서는 전동 시트 제어 기능을 개발하고 ASIL-A 요구사항을 검증했습니다."
     />
     <link
       rel="canonical"
@@ -43,22 +43,22 @@
         </div>
         <nav id="work-list" class="work-list" aria-label="담당 업무">
           <h2>양산 제어기</h2>
-          <a href="#scm1"><strong>SCM · 조향 칼럼</strong><span>1.0 통신·I/O 검증 · 2.0 담당 모듈 SiL</span></a>
+          <a href="#scm1"><strong>SCM 1.0·2.0 · 조향 칼럼</strong><span>차종별 사양에 따른 설계·개발과 SiL 검증</span></a>
           <a href="#psu"><strong>PSU · 전동 시트</strong><span>시트 위치·진단 · ASIL-A 기능안전</span></a>
 
           <h2>SCM · PSU 공통 개발 과정</h2>
-          <a href="#model"><strong>모델 설계와 MiL 검증</strong><span>MATLAB/Simulink · Test Harness</span></a>
-          <a href="#arxml"><strong>AUTOSAR 매핑</strong><span>모델 인터페이스를 ARXML로 내보내기</span></a>
-          <a href="#integration"><strong>모빌진 통합</strong><span>실제 제어기에서 HW·SW 연동 확인</span></a>
+          <a href="#model"><strong>개발 과정 1 · 모델 설계와 MiL 검증</strong><span>MATLAB/Simulink · Test Harness</span></a>
+          <a href="#arxml"><strong>개발 과정 2 · AUTOSAR 매핑</strong><span>모델 인터페이스를 ARXML로 내보내기</span></a>
+          <a href="#integration"><strong>개발 과정 3 · 모빌진 통합</strong><span>실제 제어기에서 HW·SW 연동 확인</span></a>
 
           <h2>선행 개발</h2>
           <a href="#integrated"><strong>통합제어기</strong><span>시트·램프·카메라 명령과 상태 관리</span></a>
         </nav>
         <section class="reader" aria-label="업무별 상세 설명">
         <article id="scm1">
-          <h2>SCM · 조향 칼럼</h2>
+          <h2>SCM 1.0·2.0 · 조향 칼럼</h2>
           <div class="illustration"><img src="../assets/experience/ls-ims-easy-access-scm-psu.jpg" alt="승하차 시 칼럼과 시트의 이동 방향" /></div>
-          <p>칼럼 위치를 기억하고 승하차 시 이동·복귀하는 기능을 구현했습니다. 1.0은 CAN·LIN 통신과 I/O를 검증했고, 2.0은 차종별 기능을 반영해 담당 모듈의 SiL 검증과 이슈 수정에 참여했습니다.</p>
+          <p>SCM 1.0과 2.0 모두 차종별 요구 사양을 분석해 조향 칼럼 제어 SW를 설계하고 구현했습니다. 운전 위치를 저장하고 승하차 시 칼럼이 이동·복귀하는 조건을 정의했습니다. 두 플랫폼 모두 담당 모듈의 SiL 검증을 수행했고, CAN·LIN 통신과 입출력 신호도 확인했습니다.</p>
         </article>
         <article id="psu">
           <h2>PSU · 전동 시트</h2>
@@ -66,17 +66,17 @@
           <p>시트의 위치·메모리와 승하차 기능을 구현하고 고장 진단과 Fail-safe 동작을 검증했습니다. ASIL-A 기능안전 대응 과정에서 요구사항과 인터페이스를 검증하고 SCD/SDD 문서를 작성했습니다.</p>
         </article>
         <article id="model">
-          <h2>모델 설계와 MiL 검증</h2>
+          <h2>개발 과정 1 · 모델 설계와 MiL 검증</h2>
           <div class="illustration"><img src="../assets/experience/ls-req-matlab-mil.jpg" alt="요구사항에서 모델 설계와 MiL 검증까지" /></div>
           <p>두 제어기의 요구사항을 동작 조건과 상태 전이로 나눠 모델로 설계했습니다. Test Harness에서 입력 조건을 바꾸며 모델 출력이 사양에 맞는지 확인했습니다.</p>
         </article>
         <article id="arxml">
-          <h2>AUTOSAR 매핑</h2>
+          <h2>개발 과정 2 · AUTOSAR 매핑</h2>
           <div class="illustration"><img src="../assets/experience/ls-matlab-arxml-export.jpg" alt="Simulink 모델에서 ARXML 생성" /></div>
           <p>AUTOSAR Blockset으로 모델의 Port, Runnable, Event, Interface를 RTE 흐름에 맞게 매핑하고 ARXML을 생성했습니다.</p>
         </article>
         <article id="integration">
-          <h2>모빌진 통합</h2>
+          <h2>개발 과정 3 · 모빌진 통합</h2>
           <div class="illustration"><img src="../assets/experience/ls-arxml-mobilgene-integration-v3.jpg" alt="ARXML을 모빌진에 통합하는 과정" /></div>
           <p>ARXML을 모빌진에 통합하고 실제 제어기에서 신호와 인터페이스를 확인했습니다. 반복되는 연계 작업을 Python으로 자동화하고 회로와 SW의 동작을 함께 보며 이슈를 수정했습니다.</p>
         </article>
