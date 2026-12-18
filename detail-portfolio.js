@@ -4,17 +4,11 @@ const links = [...document.querySelectorAll('.work-list a')];
 const bar = document.querySelector('.work-bar');
 const controls = bar.querySelector('.controls');
 const choose = bar.querySelector('.choose');
-const employment = document.querySelector('.employment');
-const descriptions = [...reader.querySelectorAll('.description')];
-function expand(button, open) {
-  button.setAttribute('aria-expanded', String(open));
-  document.getElementById(button.getAttribute('aria-controls')).hidden = !open;
+const title = bar.querySelector('.work-title');
+for (const panel of panels) {
+  choose.add(new Option(panel.querySelector('h2').textContent, panel.id));
 }
-function toggle(event) {
-  const button = event.currentTarget;
-  expand(button, button.getAttribute('aria-expanded') !== 'true');
-}
-choose.onclick = employment.onclick = toggle;
+choose.onchange = () => show(choose.selectedIndex);
 const [prev, next] = controls.querySelectorAll('button');
 const mobile = matchMedia('(max-width:950px)');
 const reduced = matchMedia('(prefers-reduced-motion:reduce)');
@@ -35,15 +29,6 @@ for (const img of reader.querySelectorAll('.illustration img')) {
     zoom.showModal();
   };
 }
-function layout() {
-  for (const button of [choose, employment]) {
-    button.disabled = !mobile.matches;
-    expand(button, !mobile.matches);
-  }
-  for (const item of descriptions) item.open = !mobile.matches;
-}
-layout();
-mobile.addEventListener('change', layout);
 bar.hidden = false;
 let active = 0;
 function show(index, update = true, scroll = false) {
@@ -55,8 +40,8 @@ function show(index, update = true, scroll = false) {
     else links[i].removeAttribute('aria-current');
   });
   const current = panels[active];
-  choose.textContent = current.querySelector('h2').textContent;
-  if (mobile.matches) expand(choose,false);
+  choose.selectedIndex = active;
+  title.textContent = choose.options[active].text;
   controls.querySelector('span').textContent = (active + 1) + ' / ' + panels.length;
   if (update) history.replaceState(null, '', '#' + current.id);
   if (scroll || (update && bar.getBoundingClientRect().top < 72)) {
@@ -78,17 +63,12 @@ window.addEventListener('load', () => {
 links.forEach((link,i) => link.onclick = event => {
   if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
   event.preventDefault();
-  if (mobile.matches) choose.focus({preventScroll:true});
   show(i,true,mobile.matches);
 });
 prev.onclick = () => show(active-1);
 next.onclick = () => show(active+1);
 document.addEventListener('keydown', event => {
-  if (zoom.open || event.altKey || event.ctrlKey || event.metaKey) return;
-  if (event.key === 'Escape' && mobile.matches && choose.getAttribute('aria-expanded') === 'true') {
-    expand(choose,false);
-    choose.focus();
-  }
+  if (zoom.open || event.target === choose || event.altKey || event.ctrlKey || event.metaKey) return;
   if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
     event.preventDefault();
     show(active + (event.key === 'ArrowLeft' ? -1 : 1),true,mobile.matches);
