@@ -19,7 +19,7 @@
     />
     <link rel="stylesheet" href="../styles.css?v=20260930e" />
 
-  <link rel="stylesheet" href="../portfolio.css?v=20261218"><link rel="stylesheet" href="../detail-portfolio.css?v=20261218-flow"><script src="../detail-portfolio.js?v=20261218-flow" defer></script></head>
+  <link rel="stylesheet" href="../portfolio.css?v=20261218"><link rel="stylesheet" href="../detail-portfolio.css?v=compact-1"><script src="../detail-portfolio.js?v=compact-1" defer></script></head>
   <body>
     <a class="skip-link" href="#content">본문으로 건너뛰기</a>
     <header class="site-header"><div class="header-inner container"><nav aria-label="주요 메뉴"><a href="../index.html#profile">소개</a><a href="../index.html#projects">개인 프로젝트</a><a href="../index.html#experience" aria-current="page">실무 경력</a><a href="../index.html#activities">외부활동 및 수상경력</a></nav></div></header>
@@ -27,11 +27,20 @@
     <main class="container work" id="content">
       <a class="return" href="../index.html#experience">← 실무 경력</a>
       <header class="work-intro">
-        <div><h1>LS Automotive</h1><p>SCM과 PSU의 제어 SW 개발</p></div>
-        <div>2023.10 ~ 2026.01 · 2년 4개월<br>전장 SW 설계팀 · 연구원</div>
+        <h1>LS Automotive</h1>
+        <button class="employment" aria-controls="role" aria-expanded="true" title="재직 기간과 직책" type="button">2023.10 ~ 2026.01<span class="duration"> · 2년 4개월</span></button>
+        <div id="role"><span class="short-duration">2년 4개월 · </span>전장 SW 설계팀 · 연구원</div>
       </header>
       <div class="work-layout">
-        <nav class="work-list" aria-label="담당 업무">
+        <div class="work-bar" hidden>
+          <h2><button type="button" class="choose" aria-controls="work-list" aria-expanded="false"></button></h2>
+          <div class="controls">
+            <span aria-live="polite"></span>
+            <button type="button" aria-label="이전 업무">‹</button>
+            <button type="button" aria-label="다음 업무">›</button>
+          </div>
+        </div>
+        <nav id="work-list" class="work-list" aria-label="담당 업무">
           <h2>양산 제어기</h2>
           <a href="#scm1"><strong>SCM · 조향 칼럼</strong><span>1.0 통신·I/O 검증 · 2.0 담당 모듈 SiL</span></a>
           <a href="#psu"><strong>PSU · 전동 시트</strong><span>시트 위치·진단 · ASIL-A 기능안전</span></a>
@@ -45,46 +54,53 @@
           <a href="#integrated"><strong>통합제어기</strong><span>시트·램프·카메라 명령과 상태 관리</span></a>
         </nav>
         <section class="reader" aria-label="업무별 상세 설명">
-          <div class="controls" hidden>
-            <span aria-live="polite"></span>
-            <button type="button" aria-label="이전 업무">‹</button>
-            <button type="button" aria-label="다음 업무">›</button>
-          </div>
         <article id="scm1">
-          <small>SCM · 조향 칼럼</small>
-          <h2>칼럼 위치 기억과 승하차 동작</h2>
+          <h2>SCM · 조향 칼럼</h2>
           <div class="illustration"><img src="../assets/experience/ls-ims-easy-access-scm-psu.jpg" alt="승하차 시 칼럼과 시트의 이동 방향" /></div>
-          <p>칼럼 위치를 기억하고 승하차 시 이동·복귀하는 기능을 구현했습니다. 1.0은 CAN·LIN 통신과 I/O를 검증했고, 2.0은 차종별 기능을 반영해 담당 모듈의 SiL 검증과 이슈 수정에 참여했습니다.</p>
+          <details class="description" open>
+            <summary>업무 설명</summary>
+            <p>칼럼 위치를 기억하고 승하차 시 이동·복귀하는 기능을 구현했습니다. 1.0은 CAN·LIN 통신과 I/O를 검증했고, 2.0은 차종별 기능을 반영해 담당 모듈의 SiL 검증과 이슈 수정에 참여했습니다.</p>
+          </details>
         </article>
         <article id="psu">
-          <small>PSU · 전동 시트</small>
-          <h2>시트 제어와 기능안전 검증</h2>
+          <h2>PSU · 전동 시트</h2>
           <div class="illustration"><img src="../assets/experience/ls-ims-easy-access-scm-psu.jpg" alt="승하차 시 칼럼과 시트의 이동 방향" /></div>
-          <p>시트의 위치·메모리와 승하차 기능을 구현하고 고장 진단과 Fail-safe 동작을 검증했습니다. ASIL-A 기능안전 대응 과정에서 요구사항과 인터페이스를 검증하고 SCD/SDD 문서를 작성했습니다.</p>
+          <details class="description" open>
+            <summary>업무 설명</summary>
+            <p>시트의 위치·메모리와 승하차 기능을 구현하고 고장 진단과 Fail-safe 동작을 검증했습니다. ASIL-A 기능안전 대응 과정에서 요구사항과 인터페이스를 검증하고 SCD/SDD 문서를 작성했습니다.</p>
+          </details>
         </article>
         <article id="model">
-          <small>모델 설계와 MiL 검증</small>
-          <h2>요구사항을 모델로 구현하고 검증</h2>
+          <h2>모델 설계와 MiL 검증</h2>
           <div class="illustration"><img src="../assets/experience/ls-req-matlab-mil.jpg" alt="요구사항에서 모델 설계와 MiL 검증까지" /></div>
-          <p>두 제어기의 요구사항을 동작 조건과 상태 전이로 나눠 모델로 설계했습니다. Test Harness에서 입력 조건을 바꾸며 모델 출력이 사양에 맞는지 확인했습니다.</p>
+          <details class="description" open>
+            <summary>업무 설명</summary>
+            <p>두 제어기의 요구사항을 동작 조건과 상태 전이로 나눠 모델로 설계했습니다. Test Harness에서 입력 조건을 바꾸며 모델 출력이 사양에 맞는지 확인했습니다.</p>
+          </details>
         </article>
         <article id="arxml">
-          <small>AUTOSAR 매핑</small>
-          <h2>Simulink 모델을 ARXML로 변환</h2>
+          <h2>AUTOSAR 매핑</h2>
           <div class="illustration"><img src="../assets/experience/ls-matlab-arxml-export.jpg" alt="Simulink 모델에서 ARXML 생성" /></div>
-          <p>AUTOSAR Blockset으로 모델의 Port, Runnable, Event, Interface를 RTE 흐름에 맞게 매핑하고 ARXML을 생성했습니다.</p>
+          <details class="description" open>
+            <summary>업무 설명</summary>
+            <p>AUTOSAR Blockset으로 모델의 Port, Runnable, Event, Interface를 RTE 흐름에 맞게 매핑하고 ARXML을 생성했습니다.</p>
+          </details>
         </article>
         <article id="integration">
-          <small>모빌진 통합</small>
-          <h2>모빌진에서 실제 제어기까지</h2>
+          <h2>모빌진 통합</h2>
           <div class="illustration"><img src="../assets/experience/ls-arxml-mobilgene-integration-v3.jpg" alt="ARXML을 모빌진에 통합하는 과정" /></div>
-          <p>ARXML을 모빌진에 통합하고 실제 제어기에서 신호와 인터페이스를 확인했습니다. 반복되는 연계 작업을 Python으로 자동화하고 회로와 SW의 동작을 함께 보며 이슈를 수정했습니다.</p>
+          <details class="description" open>
+            <summary>업무 설명</summary>
+            <p>ARXML을 모빌진에 통합하고 실제 제어기에서 신호와 인터페이스를 확인했습니다. 반복되는 연계 작업을 Python으로 자동화하고 회로와 SW의 동작을 함께 보며 이슈를 수정했습니다.</p>
+          </details>
         </article>
         <article id="integrated">
-          <small>통합제어기</small>
-          <h2>여러 장치의 상태와 명령 관리</h2>
+          <h2>통합제어기</h2>
           <div class="illustration"><ol class="flow"><li>시트 · 램프 · 카메라</li><li>상태 수집</li><li>통합제어기 명령 전달</li><li>장치별 응답 확인</li></ol></div>
-          <p>여러 장치의 상태를 모니터링하고 각 제어기에 명령을 전달하는 로직을 구현했습니다. 통신 인터페이스를 분석하고 명령에 따라 장치 상태가 바뀌는지 검증했습니다.</p>
+          <details class="description" open>
+            <summary>업무 설명</summary>
+            <p>여러 장치의 상태를 모니터링하고 각 제어기에 명령을 전달하는 로직을 구현했습니다. 통신 인터페이스를 분석하고 명령에 따라 장치 상태가 바뀌는지 검증했습니다.</p>
+          </details>
         </article>
         </section>
       </div>

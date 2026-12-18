@@ -19,7 +19,7 @@
     />
     <link rel="stylesheet" href="../styles.css?v=20260930e" />
 
-  <link rel="stylesheet" href="../portfolio.css?v=20261218"><link rel="stylesheet" href="../detail-portfolio.css?v=20261218-flow"><script src="../detail-portfolio.js?v=20261218-flow" defer></script></head>
+  <link rel="stylesheet" href="../portfolio.css?v=20261218"><link rel="stylesheet" href="../detail-portfolio.css?v=compact-1"><script src="../detail-portfolio.js?v=compact-1" defer></script></head>
   <body>
     <a class="skip-link" href="#content">본문으로 건너뛰기</a>
     <header class="site-header"><div class="header-inner container"><nav aria-label="주요 메뉴"><a href="../index.html#profile">소개</a><a href="../index.html#projects">개인 프로젝트</a><a href="../index.html#experience" aria-current="page">실무 경력</a><a href="../index.html#activities">외부활동 및 수상경력</a></nav></div></header>
@@ -27,11 +27,20 @@
     <main class="container work" id="content">
       <a class="return" href="../index.html#experience">← 실무 경력</a>
       <header class="work-intro">
-        <div><h1>동아전기부품</h1><p>입력 처리 → 목표 위치 결정 → 모터 구동 → 동작 검증</p></div>
-        <div>2022.03 ~ 2023.06 · 1년 4개월<br>회로2팀 · 소프트웨어 담당 · 사원 2년차</div>
+        <h1>동아전기부품</h1>
+        <button class="employment" aria-controls="role" aria-expanded="true" title="재직 기간과 직책" type="button">2022.03 ~ 2023.06<span class="duration"> · 1년 4개월</span></button>
+        <div id="role"><span class="short-duration">1년 4개월 · </span>회로2팀 · 소프트웨어 담당 · 사원 2년차</div>
       </header>
       <div class="work-layout">
-        <nav class="work-list" aria-label="담당 업무">
+        <div class="work-bar" hidden>
+          <h2><button type="button" class="choose" aria-controls="work-list" aria-expanded="false"></button></h2>
+          <div class="controls">
+            <span aria-live="polite"></span>
+            <button type="button" aria-label="이전 업무">‹</button>
+            <button type="button" aria-label="다음 업무">›</button>
+          </div>
+        </div>
+        <nav id="work-list" class="work-list" aria-label="담당 업무">
           <h2>양산 개발</h2>
           <a href="#valve1"><strong>냉매 밸브 액추에이터 1세대</strong><span>MCU 공급사 구동 코드 적용 · 공정 매칭</span></a>
           <a href="#valve2"><strong>냉매 밸브 액추에이터 2세대</strong><span>MCU 변경에 따른 구동부 재설계</span></a>
@@ -40,28 +49,29 @@
           <a href="#pt"><strong>PT 센서 액추에이터</strong><span>온도·압력에 따른 니들 밸브 제어</span></a>
         </nav>
         <section class="reader" aria-label="업무별 상세 설명">
-          <div class="controls" hidden>
-            <span aria-live="polite"></span>
-            <button type="button" aria-label="이전 업무">‹</button>
-            <button type="button" aria-label="다음 업무">›</button>
-          </div>
         <article id="valve1">
-          <small>냉매 밸브 액추에이터 1세대</small>
-          <h2>모터 회전을 밸브 개도로 변환</h2>
+          <h2>냉매 밸브 액추에이터 1세대</h2>
           <div class="illustration"><img src="../assets/experience/donga-single-flow-valve-actuator-cutaway.jpg" alt="모터의 회전이 밸브 개도로 전달되는 구조" /></div>
-          <p>MCU 공급사의 Motor Driver 코드를 분석해 모터 구동과 위치 제어에 적용했습니다. 감속 기어와 출력축을 통해 밸브가 목표만큼 열리는지 확인하고 양산 공정에 맞춰 조정했습니다.</p>
+          <details class="description" open>
+            <summary>업무 설명</summary>
+            <p>MCU 공급사의 Motor Driver 코드를 분석해 모터 구동과 위치 제어에 적용했습니다. 감속 기어와 출력축을 통해 밸브가 목표만큼 열리는지 확인하고 양산 공정에 맞춰 조정했습니다.</p>
+          </details>
         </article>
         <article id="valve2">
-          <small>냉매 밸브 액추에이터 2세대</small>
-          <h2>새 MCU에 맞춰 구동부 재설계</h2>
+          <h2>냉매 밸브 액추에이터 2세대</h2>
           <div class="illustration"><img src="../assets/experience/donga-pmsm-control-flow-20261113.png" alt="LIN에서 MCU, 게이트 드라이버, 모터로 이어지는 신호" /></div>
-          <p>LIN으로 받은 목표 위치와 방향을 해석하고 PWM으로 게이트 드라이버에 구동 명령을 전달합니다. 새 MCU에 맞춰 상보형 인버터 구동 SW와 게이트 드라이버 인터페이스를 공동 설계하고 PMSM 제어 코드를 구현·검증했습니다.</p>
+          <details class="description" open>
+            <summary>업무 설명</summary>
+            <p>LIN으로 받은 목표 위치와 방향을 해석하고 PWM으로 게이트 드라이버에 구동 명령을 전달합니다. 새 MCU에 맞춰 상보형 인버터 구동 SW와 게이트 드라이버 인터페이스를 공동 설계하고 PMSM 제어 코드를 구현·검증했습니다.</p>
+          </details>
         </article>
         <article id="pt">
-          <small>PT 센서 액추에이터</small>
-          <h2>온도·압력으로 목표 위치 계산</h2>
+          <h2>PT 센서 액추에이터</h2>
           <div class="illustration"><ol class="flow"><li>온도 · 압력 입력</li><li>니들 밸브 목표 위치 계산</li><li>모터 구동</li><li>시제품 동작 검증</li></ol></div>
-          <p>온도와 압력 센서 입력을 처리해 니들 밸브의 목표 위치를 계산했습니다. 모터를 해당 위치까지 움직이는 로직을 구현하고 시제품에서 동작을 검증했습니다.</p>
+          <details class="description" open>
+            <summary>업무 설명</summary>
+            <p>온도와 압력 센서 입력을 처리해 니들 밸브의 목표 위치를 계산했습니다. 모터를 해당 위치까지 움직이는 로직을 구현하고 시제품에서 동작을 검증했습니다.</p>
+          </details>
         </article>
         </section>
       </div>
