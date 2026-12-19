@@ -35,6 +35,8 @@ Windows에서는 `run_local_preview.bat`를 더블클릭해도 됩니다. macOS/
 - [우리여정](https://tndud2505-ops.github.io/Career_Profile/projects/dulharu.html) — **서비스 중 · Android · Google Play 출시**. 가족과 사진·글·장소를 함께 기록하고 달력과 추억 지도에서 다시 찾아보는 Google Play 출시 Android 앱. [공개 링크 ↗](https://play.google.com/store/apps/details?id=app.dulharu.couple)
 - [MORI CAM](https://tndud2505-ops.github.io/Career_Profile/projects/mori-cam.html) — **서비스 중 · Android · Google Play 정식 출시**. 사진 촬영에 컬러·필름 효과를 적용하고 네컷 사진을 저장·공유하는 Android 카메라 앱. [공개 링크 ↗](https://play.google.com/store/apps/details?id=com.moricam.app&hl=ko&gl=KR) · [앱 소개 ↗](https://mori-cam.tndud2503.chatgpt.site/)
 - [미러루](https://tndud2505-ops.github.io/Career_Profile/projects/mirror-focus.html) — **서비스 중 · Android · Google Play 출시**. 미러루(Mirroru, 기존 화장거울)는 카메라로 눈·눈썹·코·입술을 확대하고 양쪽 눈이나 눈썹을 한 화면에서 비교하는 Android 거울 앱. [공개 링크 ↗](https://play.google.com/store/apps/details?id=kr.suyong.mirrorfocus&hl=ko&gl=KR)
+- [월급도둑](https://tndud2505-ops.github.io/Career_Profile/projects/salary-clock.html) — **서비스 중 · Android · Google Play 출시**. 실시간으로 급여를 확인하고 출퇴근과 근무 시간을 달력에 기록하는 Android 앱. [공개 링크 ↗](https://play.google.com/store/apps/details?id=com.allrightsoft.clockinout)
+- [클로 갤러리](https://tndud2505-ops.github.io/Career_Profile/projects/doll-toss.html) — **서비스 중 · 웹 게임 · itch.io 공개**. 3D 집게로 인형을 뽑고 모은 인형으로 진열장을 꾸미는 웹 게임. [itch.io에서 플레이 ↗](https://tndud2505-ops.itch.io/claw-gallery)
 
 ### 서비스 중지
 
@@ -47,7 +49,6 @@ Windows에서는 `run_local_preview.bat`를 더블클릭해도 됩니다. macOS/
 
 - [Virtual MCU Training Environment](https://tndud2505-ops.github.io/Career_Profile/projects/virtual-mcu.html) — **서비스 예정 · 웹 실습 도구**. C 펌웨어·DC 모터 회로·센서 입력을 연결하고, 레지스터와 학습 문서로 제어 흐름을 익히는 브라우저 실습 서비스. [검토용 화면 ↗](https://virtual-mcu-training-env.pages.dev/) · [검토용 사용 안내 ↗](https://virtual-mcu-training-env.pages.dev/docs/unified-dc-motor-trainer-guide.html)
 - [대화 분석](https://tndud2505-ops.github.io/Career_Profile/projects/saigyeol-chat-analysis.html) — **서비스 예정 · 개발 중 · 앱**. 카카오톡 TXT에서 참여자별 통계·표현 신호·대화 연결과 원문 근거를 보여주는 개발 중인 앱.
-- [Doll Toss](https://tndud2505-ops.github.io/Career_Profile/projects/doll-toss.html) — **서비스 예정 · 개발 중 · 3D 게임**. 3D 집게를 조작해 인형을 뽑고 스테이지와 인형 도감을 진행하는 개발 중인 인형뽑기 게임.
 
 이 저장소에는 개인 비밀번호, API 키, 계좌 정보, `.env` 파일을 넣지 않습니다. 공개 데이터는 `data/career-public.json`에서 관리합니다.
 
@@ -66,7 +67,7 @@ python -m http.server 5180 --bind 127.0.0.1
 - script.js: 모바일 메뉴, 현재 구역 표시, 키보드 프로젝트 분류, 화면 맞춤·원본 확대 보기
 - data/career-public.json: 사이트에 노출하는 공개 프로필·경력·프로젝트 데이터
 - experience/: 회사별 실무 경험 상세 페이지와 공개용 시스템 개념도
-- projects/: 트레인갤러리 (Train Gallery), USED PICK, 우리여정, MORI CAM, 미러루, Jira Obsidian, COTEEPET, EMOTOWN, K Stock, Virtual MCU Training Environment, 대화 분석, Doll Toss의 개인 프로젝트 12개 소개와 기존 회사 업무 상세 자료
+- projects/: 트레인갤러리 (Train Gallery), USED PICK, 우리여정, MORI CAM, 미러루, 월급도둑, 클로 갤러리, Jira Obsidian, COTEEPET, EMOTOWN, K Stock, Virtual MCU Training Environment, 대화 분석의 개인 프로젝트 13개 소개와 기존 회사 업무 상세 자료
 - 개인 프로젝트 상세 페이지는 `서비스 소개` → `주요 기능` → `실제 화면` 순서로 구성하며, 개발·배포 단계를 구분합니다.
 - assets/: 실제 프로젝트 화면 캡처
 - 404.html: 잘못된 주소에서 소개·실무 경력·개인 프로젝트로 돌아가는 안내 페이지

@@ -225,6 +225,29 @@
       "playStoreUrl": "https://play.google.com/store/apps/details?id=kr.suyong.mirrorfocus&hl=ko&gl=KR"
     },
     {
+      "id": "salary-clock",
+      "name": "월급도둑",
+      "category": "product",
+      "categoryLabel": "제품·서비스",
+      "description": "실시간으로 급여를 확인하고 출퇴근과 근무 시간을 달력에 기록하는 Android 앱",
+      "detailPath": "./projects/salary-clock.html",
+      "cardLabel": "Android · Google Play 출시",
+      "operationalStatus": "서비스 중",
+      "externalUrl": "https://play.google.com/store/apps/details?id=com.allrightsoft.clockinout",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.allrightsoft.clockinout"
+    },
+    {
+      "id": "doll-toss",
+      "name": "클로 갤러리",
+      "category": "product",
+      "categoryLabel": "제품·서비스",
+      "description": "3D 집게로 인형을 뽑고 모은 인형으로 진열장을 꾸미는 웹 게임",
+      "detailPath": "./projects/doll-toss.html",
+      "cardLabel": "웹 게임 · itch.io 공개",
+      "operationalStatus": "서비스 중",
+      "externalUrl": "https://tndud2505-ops.itch.io/claw-gallery"
+    },
+    {
       "id": "jira-opsidian",
       "name": "Jira Obsidian",
       "category": "product",
@@ -286,16 +309,6 @@
       "description": "카카오톡 TXT에서 참여자별 통계·표현 신호·대화 연결과 원문 근거를 보여주는 개발 중인 앱",
       "detailPath": "./projects/saigyeol-chat-analysis.html",
       "cardLabel": "개발 중 · 앱",
-      "operationalStatus": "검토 중"
-    },
-    {
-      "id": "doll-toss",
-      "name": "Doll Toss",
-      "category": "product",
-      "categoryLabel": "제품·서비스",
-      "description": "3D 집게를 조작해 인형을 뽑고 스테이지와 인형 도감을 진행하는 개발 중인 인형뽑기 게임",
-      "detailPath": "./projects/doll-toss.html",
-      "cardLabel": "개발 중 · 3D 게임",
       "operationalStatus": "검토 중"
     }
   ]
