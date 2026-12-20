@@ -17,8 +17,8 @@
 ## 작업 시작
 
 ```bash
-git clone https://github.com/tndud2505-ops/Career_Profile.git
-cd Career_Profile
+git clone https://github.com/tndud2505-ops/Career-Profile.git
+cd Career-Profile
 python -m http.server 5180 --bind 127.0.0.1
 ```
 

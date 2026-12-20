@@ -7,8 +7,8 @@
 사전 조건은 Python 3.x 하나입니다. Node.js, npm, React 설치는 필요하지 않습니다.
 
 ```bash
-git clone https://github.com/tndud2505-ops/Career_Profile.git
-cd Career_Profile
+git clone https://github.com/tndud2505-ops/Career-Profile.git
+cd Career-Profile
 python -m http.server 5180 --bind 127.0.0.1
 ```
 
@@ -22,33 +22,33 @@ Windows에서는 `run_local_preview.bat`를 더블클릭해도 됩니다. macOS/
 
 `main` 브랜치에 push하면 `.github/workflows/deploy-pages.yml`이 정적 파일을 GitHub Pages로 배포합니다.
 
-- 공개 사이트: <https://tndud2505-ops.github.io/Career_Profile/>
-- 저장소: <https://github.com/tndud2505-ops/Career_Profile>
+- 공개 사이트: <https://tndud2505-ops.github.io/Career-Profile/>
+- 저장소: <https://github.com/tndud2505-ops/Career-Profile>
 - Pages 설정: Repository Settings → Pages → Source를 `GitHub Actions`로 선택
 
 ## 개인 프로젝트
 
 ### 서비스 중
 
-- [트레인갤러리 (Train Gallery)](https://tndud2505-ops.github.io/Career_Profile/projects/train-gallery.html) — **서비스 중 · Android · Google Play 출시**. 운동 영상을 날짜별 달력에 기록하고 태그·즐겨찾기로 모아, 구간·자막·스티커를 편집해 선택한 영상으로 브이로그를 만드는 모바일 앱. [공개 링크 ↗](https://play.google.com/store/apps/details?id=com.trainingapp.traingallery)
-- [USED PICK](https://tndud2505-ops.github.io/Career_Profile/projects/used-market-agent.html) — **서비스 중 · 웹 · Android 출시**. 여러 중고 플랫폼의 PC 부품 매물을 통합 검색하고 모델별 시세·가격 추이·부품 조합 비용을 비교하는 웹·Android 서비스. [공개 링크 ↗](https://www.used-pick.com/) · [Google Play ↗](https://play.google.com/store/apps/details?id=com.usedpick.app)
-- [우리여정](https://tndud2505-ops.github.io/Career_Profile/projects/dulharu.html) — **서비스 중 · Android · Google Play 출시**. 가족과 사진·글·장소를 함께 기록하고 달력과 추억 지도에서 다시 찾아보는 Google Play 출시 Android 앱. [공개 링크 ↗](https://play.google.com/store/apps/details?id=app.dulharu.couple)
-- [MORI CAM](https://tndud2505-ops.github.io/Career_Profile/projects/mori-cam.html) — **서비스 중 · Android · Google Play 정식 출시**. 사진 촬영에 컬러·필름 효과를 적용하고 네컷 사진을 저장·공유하는 Android 카메라 앱. [공개 링크 ↗](https://play.google.com/store/apps/details?id=com.moricam.app&hl=ko&gl=KR) · [앱 소개 ↗](https://mori-cam.tndud2503.chatgpt.site/)
-- [미러루](https://tndud2505-ops.github.io/Career_Profile/projects/mirror-focus.html) — **서비스 중 · Android · Google Play 출시**. 미러루(Mirroru, 기존 화장거울)는 카메라로 눈·눈썹·코·입술을 확대하고 양쪽 눈이나 눈썹을 한 화면에서 비교하는 Android 거울 앱. [공개 링크 ↗](https://play.google.com/store/apps/details?id=kr.suyong.mirrorfocus&hl=ko&gl=KR)
-- [월급도둑](https://tndud2505-ops.github.io/Career_Profile/projects/salary-clock.html) — **서비스 중 · Android · Google Play 출시**. 실시간으로 급여를 확인하고 출퇴근과 근무 시간을 달력에 기록하는 Android 앱. [공개 링크 ↗](https://play.google.com/store/apps/details?id=com.allrightsoft.clockinout)
-- [클로 갤러리](https://tndud2505-ops.github.io/Career_Profile/projects/doll-toss.html) — **서비스 중 · 웹 게임 · itch.io 공개**. 3D 집게로 인형을 뽑고 모은 인형으로 진열장을 꾸미는 웹 게임. [itch.io에서 플레이 ↗](https://tndud2505-ops.itch.io/claw-gallery)
+- [트레인갤러리 (Train Gallery)](https://tndud2505-ops.github.io/Career-Profile/projects/train-gallery.html) — **서비스 중 · Android · Google Play 출시**. 운동 영상을 날짜별 달력에 기록하고 태그·즐겨찾기로 모아, 구간·자막·스티커를 편집해 선택한 영상으로 브이로그를 만드는 모바일 앱. [공개 링크 ↗](https://play.google.com/store/apps/details?id=com.trainingapp.traingallery)
+- [USED PICK](https://tndud2505-ops.github.io/Career-Profile/projects/used-market-agent.html) — **서비스 중 · 웹 · Android 출시**. 여러 중고 플랫폼의 PC 부품 매물을 통합 검색하고 모델별 시세·가격 추이·부품 조합 비용을 비교하는 웹·Android 서비스. [공개 링크 ↗](https://www.used-pick.com/) · [Google Play ↗](https://play.google.com/store/apps/details?id=com.usedpick.app)
+- [우리여정](https://tndud2505-ops.github.io/Career-Profile/projects/dulharu.html) — **서비스 중 · Android · Google Play 출시**. 가족과 사진·글·장소를 함께 기록하고 달력과 추억 지도에서 다시 찾아보는 Google Play 출시 Android 앱. [공개 링크 ↗](https://play.google.com/store/apps/details?id=app.dulharu.couple)
+- [MORI CAM](https://tndud2505-ops.github.io/Career-Profile/projects/mori-cam.html) — **서비스 중 · Android · Google Play 정식 출시**. 사진 촬영에 컬러·필름 효과를 적용하고 네컷 사진을 저장·공유하는 Android 카메라 앱. [공개 링크 ↗](https://play.google.com/store/apps/details?id=com.moricam.app&hl=ko&gl=KR) · [앱 소개 ↗](https://mori-cam.tndud2503.chatgpt.site/)
+- [미러루](https://tndud2505-ops.github.io/Career-Profile/projects/mirror-focus.html) — **서비스 중 · Android · Google Play 출시**. 미러루(Mirroru, 기존 화장거울)는 카메라로 눈·눈썹·코·입술을 확대하고 양쪽 눈이나 눈썹을 한 화면에서 비교하는 Android 거울 앱. [공개 링크 ↗](https://play.google.com/store/apps/details?id=kr.suyong.mirrorfocus&hl=ko&gl=KR)
+- [월급도둑](https://tndud2505-ops.github.io/Career-Profile/projects/salary-clock.html) — **서비스 중 · Android · Google Play 출시**. 실시간으로 급여를 확인하고 출퇴근과 근무 시간을 달력에 기록하는 Android 앱. [공개 링크 ↗](https://play.google.com/store/apps/details?id=com.allrightsoft.clockinout)
+- [클로 갤러리](https://tndud2505-ops.github.io/Career-Profile/projects/doll-toss.html) — **서비스 중 · 웹 게임 · itch.io 공개**. 3D 집게로 인형을 뽑고 모은 인형으로 진열장을 꾸미는 웹 게임. [itch.io에서 플레이 ↗](https://tndud2505-ops.itch.io/claw-gallery)
 
 ### 서비스 중지
 
-- [Jira Obsidian](https://tndud2505-ops.github.io/Career_Profile/projects/jira-mini.html) — **서비스 중지 · Jira 앱**. Jira Cloud 이슈의 계층과 연결 관계를 시각화하고, 선행·연관·검증 관계를 직접 추가하는 앱. [과거 사이트 ↗](https://marketplace.atlassian.com/apps/1923219004) · [과거 사이트 ↗](https://tndud2505-ops.github.io/jira-obsidian-support/docs.html)
-- [COTEEPET](https://tndud2505-ops.github.io/Career_Profile/projects/coteepet.html) — **서비스 중지 · 웹 카탈로그**. Codex Pet 캐릭터를 검색하고 9가지 동작 미리보기·패키지 업로드·무료 다운로드를 제공하는 웹 카탈로그.
-- [EMOTOWN](https://tndud2505-ops.github.io/Career_Profile/projects/emotown.html) — **서비스 중지 · 웹 갤러리**. 디자인 작업용 이모티콘 세트를 검색·분류하고 무료 다운로드와 제작자 이미지·ZIP 업로드를 제공하는 웹 갤러리.
-- [K Stock](https://tndud2505-ops.github.io/Career_Profile/projects/k-stock.html) — **서비스 중지 · 웹 서비스**. 국내 주식의 캔들·거래량·이동평균선과 비교 지표를 함께 보는 상세 차트 중심의 시장 탐색 서비스.
+- [Jira Obsidian](https://tndud2505-ops.github.io/Career-Profile/projects/jira-mini.html) — **서비스 중지 · Jira 앱**. Jira Cloud 이슈의 계층과 연결 관계를 시각화하고, 선행·연관·검증 관계를 직접 추가하는 앱. [과거 사이트 ↗](https://marketplace.atlassian.com/apps/1923219004) · [과거 사이트 ↗](https://tndud2505-ops.github.io/jira-obsidian-support/docs.html)
+- [COTEEPET](https://tndud2505-ops.github.io/Career-Profile/projects/coteepet.html) — **서비스 중지 · 웹 카탈로그**. Codex Pet 캐릭터를 검색하고 9가지 동작 미리보기·패키지 업로드·무료 다운로드를 제공하는 웹 카탈로그.
+- [EMOTOWN](https://tndud2505-ops.github.io/Career-Profile/projects/emotown.html) — **서비스 중지 · 웹 갤러리**. 디자인 작업용 이모티콘 세트를 검색·분류하고 무료 다운로드와 제작자 이미지·ZIP 업로드를 제공하는 웹 갤러리.
+- [K Stock](https://tndud2505-ops.github.io/Career-Profile/projects/k-stock.html) — **서비스 중지 · 웹 서비스**. 국내 주식의 캔들·거래량·이동평균선과 비교 지표를 함께 보는 상세 차트 중심의 시장 탐색 서비스.
 
 ### 서비스 예정
 
-- [Virtual MCU Training Environment](https://tndud2505-ops.github.io/Career_Profile/projects/virtual-mcu.html) — **서비스 예정 · 웹 실습 도구**. C 펌웨어·DC 모터 회로·센서 입력을 연결하고, 레지스터와 학습 문서로 제어 흐름을 익히는 브라우저 실습 서비스. [검토용 화면 ↗](https://virtual-mcu-training-env.pages.dev/) · [검토용 사용 안내 ↗](https://virtual-mcu-training-env.pages.dev/docs/unified-dc-motor-trainer-guide.html)
-- [대화 분석](https://tndud2505-ops.github.io/Career_Profile/projects/saigyeol-chat-analysis.html) — **서비스 예정 · 개발 중 · 앱**. 카카오톡 TXT에서 참여자별 통계·표현 신호·대화 연결과 원문 근거를 보여주는 개발 중인 앱.
+- [Virtual MCU Training Environment](https://tndud2505-ops.github.io/Career-Profile/projects/virtual-mcu.html) — **서비스 예정 · 웹 실습 도구**. C 펌웨어·DC 모터 회로·센서 입력을 연결하고, 레지스터와 학습 문서로 제어 흐름을 익히는 브라우저 실습 서비스. [검토용 화면 ↗](https://virtual-mcu-training-env.pages.dev/) · [검토용 사용 안내 ↗](https://virtual-mcu-training-env.pages.dev/docs/unified-dc-motor-trainer-guide.html)
+- [대화 분석](https://tndud2505-ops.github.io/Career-Profile/projects/saigyeol-chat-analysis.html) — **서비스 예정 · 개발 중 · 앱**. 카카오톡 TXT에서 참여자별 통계·표현 신호·대화 연결과 원문 근거를 보여주는 개발 중인 앱.
 
 이 저장소에는 개인 비밀번호, API 키, 계좌 정보, `.env` 파일을 넣지 않습니다. 공개 데이터는 `data/career-public.json`에서 관리합니다.
 
