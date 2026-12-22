@@ -194,7 +194,7 @@
       "detailPath": "./projects/dulharu.html",
       "cardLabel": "Android · Google Play 출시",
       "operationalStatus": "서비스 중",
-      "githubUrl": "https://github.com/tndud2505-ops/dulharu-android",
+      "githubUrl": "https://github.com/tndud2505-ops/AllrightSoft/releases",
       "externalUrl": "https://play.google.com/store/apps/details?id=app.dulharu.couple",
       "playStoreUrl": "https://play.google.com/store/apps/details?id=app.dulharu.couple"
     },
@@ -207,7 +207,7 @@
       "detailPath": "./projects/mori-cam.html",
       "cardLabel": "Android · Google Play 정식 출시",
       "operationalStatus": "서비스 중",
-      "githubUrl": "https://github.com/tndud2505-ops/MORI-CAM-Downloads",
+      "githubUrl": "https://github.com/tndud2505-ops/AllrightSoft/releases",
       "externalUrl": "https://play.google.com/store/apps/details?id=com.moricam.app&hl=ko&gl=KR",
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.moricam.app&hl=ko&gl=KR",
       "websiteUrl": "https://mori-cam.tndud2503.chatgpt.site/"
@@ -248,6 +248,19 @@
       "externalUrl": "https://tndud2505-ops.itch.io/claw-gallery"
     },
     {
+      "id": "yeobaek-memo",
+      "name": "여백 메모",
+      "category": "product",
+      "categoryLabel": "제품·서비스",
+      "description": "글·사진·손글씨와 스티커를 한 장에 모으고 기기에 저장하는 Android 디지털 공책·메모 앱",
+      "detailPath": "./projects/yeobaek-memo.html",
+      "cardLabel": "Android · Google Play 출시",
+      "operationalStatus": "서비스 중",
+      "externalUrl": "https://play.google.com/store/apps/details?id=app.memo.v2",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=app.memo.v2",
+      "websiteUrl": "https://allrightsoftware.com/yeobaek-memo/"
+    },
+    {
       "id": "jira-opsidian",
       "name": "Jira Obsidian",
       "category": "product",
@@ -256,7 +269,7 @@
       "detailPath": "./projects/jira-mini.html",
       "cardLabel": "Jira 앱",
       "operationalStatus": "폐기",
-      "documentationUrl": "https://tndud2505-ops.github.io/jira-obsidian-support/docs.html",
+      "documentationUrl": "https://allrightsoftware.com/jira-obsidian/docs.html",
       "marketplaceUrl": "https://marketplace.atlassian.com/apps/1923219004"
     },
     {

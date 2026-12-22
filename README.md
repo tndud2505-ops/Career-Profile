@@ -37,10 +37,11 @@ Windows에서는 `run_local_preview.bat`를 더블클릭해도 됩니다. macOS/
 - [미러루](https://tndud2505-ops.github.io/Career-Profile/projects/mirror-focus.html) — **서비스 중 · Android · Google Play 출시**. 미러루(Mirroru, 기존 화장거울)는 카메라로 눈·눈썹·코·입술을 확대하고 양쪽 눈이나 눈썹을 한 화면에서 비교하는 Android 거울 앱. [공개 링크 ↗](https://play.google.com/store/apps/details?id=kr.suyong.mirrorfocus&hl=ko&gl=KR)
 - [월급도둑](https://tndud2505-ops.github.io/Career-Profile/projects/salary-clock.html) — **서비스 중 · Android · Google Play 출시**. 실시간으로 급여를 확인하고 출퇴근과 근무 시간을 달력에 기록하는 Android 앱. [공개 링크 ↗](https://play.google.com/store/apps/details?id=com.allrightsoft.clockinout)
 - [클로 갤러리](https://tndud2505-ops.github.io/Career-Profile/projects/doll-toss.html) — **서비스 중 · 웹 게임 · itch.io 공개**. 3D 집게로 인형을 뽑고 모은 인형으로 진열장을 꾸미는 웹 게임. [itch.io에서 플레이 ↗](https://tndud2505-ops.itch.io/claw-gallery)
+- [여백 메모](https://tndud2505-ops.github.io/Career-Profile/projects/yeobaek-memo.html) — **서비스 중 · Android · Google Play 출시**. 글·사진·손글씨와 스티커를 한 장에 모으고 기기에 저장하는 Android 디지털 공책·메모 앱. [공개 링크 ↗](https://play.google.com/store/apps/details?id=app.memo.v2) · [앱 소개 ↗](https://allrightsoftware.com/yeobaek-memo/)
 
 ### 서비스 중지
 
-- [Jira Obsidian](https://tndud2505-ops.github.io/Career-Profile/projects/jira-mini.html) — **서비스 중지 · Jira 앱**. Jira Cloud 이슈의 계층과 연결 관계를 시각화하고, 선행·연관·검증 관계를 직접 추가하는 앱. [과거 사이트 ↗](https://marketplace.atlassian.com/apps/1923219004) · [과거 사이트 ↗](https://tndud2505-ops.github.io/jira-obsidian-support/docs.html)
+- [Jira Obsidian](https://tndud2505-ops.github.io/Career-Profile/projects/jira-mini.html) — **서비스 중지 · Jira 앱**. Jira Cloud 이슈의 계층과 연결 관계를 시각화하고, 선행·연관·검증 관계를 직접 추가하는 앱. [과거 사이트 ↗](https://marketplace.atlassian.com/apps/1923219004) · [과거 사이트 ↗](https://allrightsoftware.com/jira-obsidian/docs.html)
 - [COTEEPET](https://tndud2505-ops.github.io/Career-Profile/projects/coteepet.html) — **서비스 중지 · 웹 카탈로그**. Codex Pet 캐릭터를 검색하고 9가지 동작 미리보기·패키지 업로드·무료 다운로드를 제공하는 웹 카탈로그.
 - [EMOTOWN](https://tndud2505-ops.github.io/Career-Profile/projects/emotown.html) — **서비스 중지 · 웹 갤러리**. 디자인 작업용 이모티콘 세트를 검색·분류하고 무료 다운로드와 제작자 이미지·ZIP 업로드를 제공하는 웹 갤러리.
 - [K Stock](https://tndud2505-ops.github.io/Career-Profile/projects/k-stock.html) — **서비스 중지 · 웹 서비스**. 국내 주식의 캔들·거래량·이동평균선과 비교 지표를 함께 보는 상세 차트 중심의 시장 탐색 서비스.
@@ -67,7 +68,7 @@ python -m http.server 5180 --bind 127.0.0.1
 - script.js: 모바일 메뉴, 현재 구역 표시, 키보드 프로젝트 분류, 화면 맞춤·원본 확대 보기
 - data/career-public.json: 사이트에 노출하는 공개 프로필·경력·프로젝트 데이터
 - experience/: 회사별 실무 경험 상세 페이지와 공개용 시스템 개념도
-- projects/: 트레인갤러리 (Train Gallery), USED PICK, 우리여정, MORI CAM, 미러루, 월급도둑, 클로 갤러리, Jira Obsidian, COTEEPET, EMOTOWN, K Stock, Virtual MCU Training Environment, 대화 분석의 개인 프로젝트 13개 소개와 기존 회사 업무 상세 자료
+- projects/: 트레인갤러리 (Train Gallery), USED PICK, 우리여정, MORI CAM, 미러루, 월급도둑, 클로 갤러리, 여백 메모, Jira Obsidian, COTEEPET, EMOTOWN, K Stock, Virtual MCU Training Environment, 대화 분석의 개인 프로젝트 14개 소개와 기존 회사 업무 상세 자료
 - 개인 프로젝트 상세 페이지는 `서비스 소개` → `주요 기능` → `실제 화면` 순서로 구성하며, 개발·배포 단계를 구분합니다.
 - assets/: 실제 프로젝트 화면 캡처
 - 404.html: 잘못된 주소에서 소개·실무 경력·개인 프로젝트로 돌아가는 안내 페이지
